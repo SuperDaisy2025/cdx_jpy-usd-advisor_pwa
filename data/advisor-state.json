@@ -1,5 +1,5 @@
 {
-  "generatedAtJst": "2026-11-30 13:11",
+  "generatedAtJst": "2026-12-01 20:44",
   "startingCapitalJpy": 1000000,
   "policy": {
     "basePair": "USD/JPY",
@@ -14,7 +14,7 @@
     "directionLabel": "中立",
     "confidence": 0.51,
     "summary": "中立を基本シナリオにします。トレンド、IMM、ニュースが拮抗しているため、最大50%の制約内でも動かす量は抑えています。",
-    "score": 0.032,
+    "score": 0.039,
     "reasons": [
       "直近のUSD/JPYは157.690で、1つ前の観測値からの勢いを0.00として評価しました。",
       "IMMの円ポジションは-84,200で、前週比の変化を0.09として売買比率に反映しました。",
@@ -114,7 +114,7 @@
   "news": {
     "provider": "Google News RSS",
     "summary": "ニュースは中立寄りです。",
-    "score": 0,
+    "score": 0.036,
     "items": [
       {
         "title": "Speech by Vice Chair for Supervision Bowman on modernizing banking supervision: a shared agenda for the Americas - Federal Reserve (.gov)",
@@ -125,35 +125,35 @@
         "score": 0
       },
       {
-        "title": "Tenth District Beige Book - Kansas City - Federal Reserve",
-        "summary": "Tenth District Beige Book &nbsp;&nbsp; Kansas City - Federal Reserve",
-        "publishedAt": "Wed, 25 Nov 2026 08:00:00 GMT",
-        "source": "Kansas City - Federal Reserve",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSEVoRlV1TG5idllmUUJMUG5oMEhZaE1ORjY4VldSQV9JTE9iZlQ3TUhGRjRNSVIxU2QxcWZyWmVpclRENEh5bFlaQm9wYXRNcF9HQWVIVnhPeW5Xa25tcmJkNkwwc0xnN0RFS2FHQUNqS3dPZEh2WFdoc3lUNkJ0dA?oc=5",
+        "title": "US banks tap Fed repo facility for $65 billion as month-end funding pressure weighs - Reuters",
+        "summary": "US banks tap Fed repo facility for $65 billion as month-end funding pressure weighs &nbsp;&nbsp; Reuters",
+        "publishedAt": "Mon, 30 Nov 2026 22:53:32 GMT",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWDZpdXRxbzJRVnNXcVlUbGN0dnk5Q0xsSzhxZWlQTnRZZXBIWGwwckJvTXRLTFBxODA5OVllT0N5alk1WnZJUDdSWEZqSWI4enJmMk5EdTM3eWJTeVBWMUMzLVdjTEJWQzV3eHZXdHpiQTVKQXRFSlduZHp0ZEZlYU5QNFZNclJ1UV9OZXZyMVdob1gySUlwYk10czhOWHZVT1I2UF9LdWJOZGtyOVZKRm5OT3NVYUhSbGNrQzVSYTNHZXFWRU1N?oc=5",
         "score": 0
       },
       {
-        "title": "The Beige Book – First District - Federal Reserve Bank of Boston",
-        "summary": "The Beige Book – First District &nbsp;&nbsp; Federal Reserve Bank of Boston",
-        "publishedAt": "Wed, 25 Nov 2026 19:48:35 GMT",
-        "source": "Federal Reserve Bank of Boston",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcTNyYzVQZm13aDRHdDVUQlVVd3RicW5OUGExTW1CVE1URHFxQWJfREJXU2plSk41bXBESmtpUXpVZzM0Rk0zT0FZdkpvZnBHaWlDUWkyTXhuWHhEMFI3NWszdHMtY1hDZ2tQdEJZOUlaVi1LdDQ4QkZWdmZRQk9TcURqWnhDeEdIYkpxSWFySkhzX1dFU2NrVnZzY3duUXZQZUZzSkRXVFVsUVQ2OTFZYk5PX0xtX1Rqd0xLU1lialAyVjE1LVozQVdEcUhmVW8?oc=5",
+        "title": "Federal Reserve Bowman’s Silicon Valley Bank Witch Hunt Lacks Credibility - Better Markets",
+        "summary": "Federal Reserve Bowman’s Silicon Valley Bank Witch Hunt Lacks Credibility &nbsp;&nbsp; Better Markets",
+        "publishedAt": "Mon, 30 Nov 2026 22:33:46 GMT",
+        "source": "Better Markets",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeHlJQnRpUWFVQllkVlJZSm9teTRJcWdHZkhuV3lfZjJQTmxfNjYzLTVsR2tDSl9DWU5fT1hZdU16RnpvRW5GODBhX3lPS3JteEpoVmIyMjBOYVR3aHVqLWJqbkRCWTcyZGd0amFZWTR2dVZHS2haTk5JQjJGSVQ5ZUsxcVFLdzhWcEM4REtBTHdEeGNwOGdGdU5qVFF4elR0LUtWNkwtemI2LWx6?oc=5",
         "score": 0
       },
       {
-        "title": "Making Missing Markets: Catalyzing Capital and Igniting Innovation - Federal Reserve Bank of New York",
-        "summary": "Making Missing Markets: Catalyzing Capital and Igniting Innovation &nbsp;&nbsp; Federal Reserve Bank of New York",
-        "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
-        "source": "Federal Reserve Bank of New York",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPblE2b1lhT0VscmhqWHlpOWZJendmRmlQZFFPVUZFc0JENk1SODRoclpqc0QtWk14dXB4TkZNaEpPaF83VVBsb2VvekhOQjl6X0IyNWpxdDVscm05OUxJZHRkYzFUa2s0UG1vLVhZVl9kRHBBVHlTOENfSUxIdlBpQ1hfdw?oc=5",
-        "score": 0
+        "title": "Fed rate hike bets bolster US Dollar and weigh on Japanese Yen - www.tmgm.com",
+        "summary": "Fed rate hike bets bolster US Dollar and weigh on Japanese Yen &nbsp;&nbsp; www.tmgm.com",
+        "publishedAt": "Tue, 01 Dec 2026 07:30:00 GMT",
+        "source": "www.tmgm.com",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOW5jZDdYR3pVbUNvYll1dEdfbkJZWnpFZy1VdzM1cFR0ZXZuYTVTa2R6eTMtQ2hBQ2hzZ3hCOFZyWl9lejRBcWpRZXlrV2ZGNy1pS3NFS3BKMzBZbFVTOFRhaExOU2pRS0Y0dWs0bF9uRHlINTNLRWQ4R2tlYkNOOFRZSDNfRzF4QmJ2UUg2WWtIazlRT01Gakc5WHJ6ME5kSll1VE1EVGtNc2ozbmg4WmRRaEtmczRleG16M2NlQ25hZVgwNDV3ag?oc=5",
+        "score": 0.18
       },
       {
-        "title": "Productivity and Jobs Task Force Conference - Federal Reserve Bank of San Francisco",
-        "summary": "Productivity and Jobs Task Force Conference &nbsp;&nbsp; Federal Reserve Bank of San Francisco",
-        "publishedAt": "Mon, 16 Nov 2026 08:00:00 GMT",
-        "source": "Federal Reserve Bank of San Francisco",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa29BVU9nZnZzQlctVXprcU5DV2dPYklndHM1aTFMWktWRlVpQ080bmtJUW1pSjVSamhRSENSWVM0SHZhWWxwQV9FZThuaU9vRVdFOUttNDRtRUxJOFRkOWJ2d0xxbFczQi15cVd6S3J0U2xLODRXUGRuTTZ4V2I4ckJqRUlkTzk1ZENqVk42V1dJazFSdFI1Ymx0VlM?oc=5",
+        "title": "Dollar set for strongest month since July 2025 with U.S. data, AI trade in focus - CNBC",
+        "summary": "Dollar set for strongest month since July 2025 with U.S. data, AI trade in focus &nbsp;&nbsp; CNBC",
+        "publishedAt": "Mon, 30 Nov 2026 04:41:00 GMT",
+        "source": "CNBC",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU2VadnpHNENjMU9OcjBSRk9qNF9Ka0pSc2YzcFRSRXhwVWs5NlNEVEtjQmRzQ3BzVWJQakRZN29lTVVLd2tpUE0zWjN3SFp0TU5YVnZQYjNtdG5yUUk4emx3LUc3Q3I5dHlhM1cxZWRKUGI1LUlzTURIa3BZMGJfM3JxVV8wTkllZEHSAY8BQVVfeXFMTnlGVUxjMzNlc0ZIbzlCUVdHMmYwVG9NUVVFcE85cHd1ay0xR2QxaVVNN1ZOZGM5aXh2MzdYSlctWHZjczdqcGV2QXd4VEs5NUNObWN0NkIzdWcyUzhLZG1IV0hveTMyMG1yMDE1N1o2Sk9IUXlBZURVLWFkM2toVkJwOGJYampnbUZPZDM4NnM?oc=5",
         "score": 0
       }
     ]
