@@ -1,5 +1,5 @@
 {
-  "generatedAtJst": "2026-12-01 20:44",
+  "generatedAtJst": "2026-12-03 03:12",
   "startingCapitalJpy": 1000000,
   "policy": {
     "basePair": "USD/JPY",
@@ -14,18 +14,18 @@
     "directionLabel": "中立",
     "confidence": 0.51,
     "summary": "中立を基本シナリオにします。トレンド、IMM、ニュースが拮抗しているため、最大50%の制約内でも動かす量は抑えています。",
-    "score": 0.039,
+    "score": 0.017,
     "reasons": [
       "直近のUSD/JPYは157.690で、1つ前の観測値からの勢いを0.00として評価しました。",
       "IMMの円ポジションは-84,200で、前週比の変化を0.09として売買比率に反映しました。",
       "ニュースは中立寄りです。",
-      "レバレッジなし、最大移動比率50%のルールにより、今回の推奨比率は2%です。"
+      "レバレッジなし、最大移動比率50%のルールにより、今回の推奨比率は1%です。"
     ]
   },
   "recommendation": {
     "action": "HOLD",
-    "allocationRatio": 0.02,
-    "moveAmountJpy": 20000,
+    "allocationRatio": 0.01,
+    "moveAmountJpy": 10000,
     "cashJpyAfterTrade": 1000000,
     "usdAfterTrade": 0
   },
@@ -88,8 +88,8 @@
     {
       "timeJst": "2026-06-28 08:00",
       "action": "様子見",
-      "ratio": 0.02,
-      "amountJpy": 20000,
+      "ratio": 0.01,
+      "amountJpy": 10000,
       "usdJpy": 157.69,
       "totalJpy": 1000000
     }
@@ -114,47 +114,47 @@
   "news": {
     "provider": "Google News RSS",
     "summary": "ニュースは中立寄りです。",
-    "score": 0.036,
+    "score": -0.072,
     "items": [
       {
-        "title": "Speech by Vice Chair for Supervision Bowman on modernizing banking supervision: a shared agenda for the Americas - Federal Reserve (.gov)",
-        "summary": "Speech by Vice Chair for Supervision Bowman on modernizing banking supervision: a shared agenda for the Americas &nbsp;&nbsp; Federal Reserve (.gov)",
-        "publishedAt": "Wed, 25 Nov 2026 12:29:21 GMT",
-        "source": "Federal Reserve (.gov)",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03Mkd3YWZlb04wQkQ1M1hFUDU1a1VvUHAxOHhSTlo3Z05rbEtfUFBITHRwZkN0MnJUT1dkOHJtZmN1bThIc2pueWZtUFA3eENOdV9SdEtaSGNyaHhlczRjd0ViY1M5MWVSdkg3V1ZJOERiWVN6dEhB?oc=5",
-        "score": 0
+        "title": "Yen Crumbles Past 160, Putting Markets on Intervention Watch - WSJ",
+        "summary": "Yen Crumbles Past 160, Putting Markets on Intervention Watch &nbsp;&nbsp; WSJ",
+        "publishedAt": "Wed, 02 Dec 2026 09:56:00 GMT",
+        "source": "WSJ",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMEFaZi1VMmd4ZGZ4Q1NxWG8xY3Bxc3AzTE84bVktZzQyc1h2eEd6czlpaUY2ZEN4NVZyZ08td0xrd0ZUZVlPdTZiUUh0Y0dyMV8wYndTQi1zLUNENng5TG5LRGFuaUY3SHQ1T2NjUVR6M0h1LXVrTGhDSGp4U1NsNngyZEY2UURkM21rMjdGTmtNMnNEeGszcTFvbzVpaWtndm1FVmU4RQ?oc=5",
+        "score": -0.18
       },
       {
-        "title": "US banks tap Fed repo facility for $65 billion as month-end funding pressure weighs - Reuters",
-        "summary": "US banks tap Fed repo facility for $65 billion as month-end funding pressure weighs &nbsp;&nbsp; Reuters",
-        "publishedAt": "Mon, 30 Nov 2026 22:53:32 GMT",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWDZpdXRxbzJRVnNXcVlUbGN0dnk5Q0xsSzhxZWlQTnRZZXBIWGwwckJvTXRLTFBxODA5OVllT0N5alk1WnZJUDdSWEZqSWI4enJmMk5EdTM3eWJTeVBWMUMzLVdjTEJWQzV3eHZXdHpiQTVKQXRFSlduZHp0ZEZlYU5QNFZNclJ1UV9OZXZyMVdob1gySUlwYk10czhOWHZVT1I2UF9LdWJOZGtyOVZKRm5OT3NVYUhSbGNrQzVSYTNHZXFWRU1N?oc=5",
-        "score": 0
-      },
-      {
-        "title": "Federal Reserve Bowman’s Silicon Valley Bank Witch Hunt Lacks Credibility - Better Markets",
-        "summary": "Federal Reserve Bowman’s Silicon Valley Bank Witch Hunt Lacks Credibility &nbsp;&nbsp; Better Markets",
-        "publishedAt": "Mon, 30 Nov 2026 22:33:46 GMT",
-        "source": "Better Markets",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeHlJQnRpUWFVQllkVlJZSm9teTRJcWdHZkhuV3lfZjJQTmxfNjYzLTVsR2tDSl9DWU5fT1hZdU16RnpvRW5GODBhX3lPS3JteEpoVmIyMjBOYVR3aHVqLWJqbkRCWTcyZGd0amFZWTR2dVZHS2haTk5JQjJGSVQ5ZUsxcVFLdzhWcEM4REtBTHdEeGNwOGdGdU5qVFF4elR0LUtWNkwtemI2LWx6?oc=5",
-        "score": 0
-      },
-      {
-        "title": "Fed rate hike bets bolster US Dollar and weigh on Japanese Yen - www.tmgm.com",
-        "summary": "Fed rate hike bets bolster US Dollar and weigh on Japanese Yen &nbsp;&nbsp; www.tmgm.com",
-        "publishedAt": "Tue, 01 Dec 2026 07:30:00 GMT",
-        "source": "www.tmgm.com",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOW5jZDdYR3pVbUNvYll1dEdfbkJZWnpFZy1VdzM1cFR0ZXZuYTVTa2R6eTMtQ2hBQ2hzZ3hCOFZyWl9lejRBcWpRZXlrV2ZGNy1pS3NFS3BKMzBZbFVTOFRhaExOU2pRS0Y0dWs0bF9uRHlINTNLRWQ4R2tlYkNOOFRZSDNfRzF4QmJ2UUg2WWtIazlRT01Gakc5WHJ6ME5kSll1VE1EVGtNc2ozbmg4WmRRaEtmczRleG16M2NlQ25hZVgwNDV3ag?oc=5",
-        "score": 0.18
-      },
-      {
-        "title": "Dollar set for strongest month since July 2025 with U.S. data, AI trade in focus - CNBC",
-        "summary": "Dollar set for strongest month since July 2025 with U.S. data, AI trade in focus &nbsp;&nbsp; CNBC",
-        "publishedAt": "Mon, 30 Nov 2026 04:41:00 GMT",
+        "title": "Dollar holds near 21-month high on Fed bets as yen breaches 160 - CNBC",
+        "summary": "Dollar holds near 21-month high on Fed bets as yen breaches 160 &nbsp;&nbsp; CNBC",
+        "publishedAt": "Wed, 02 Dec 2026 04:36:00 GMT",
         "source": "CNBC",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU2VadnpHNENjMU9OcjBSRk9qNF9Ka0pSc2YzcFRSRXhwVWs5NlNEVEtjQmRzQ3BzVWJQakRZN29lTVVLd2tpUE0zWjN3SFp0TU5YVnZQYjNtdG5yUUk4emx3LUc3Q3I5dHlhM1cxZWRKUGI1LUlzTURIa3BZMGJfM3JxVV8wTkllZEHSAY8BQVVfeXFMTnlGVUxjMzNlc0ZIbzlCUVdHMmYwVG9NUVVFcE85cHd1ay0xR2QxaVVNN1ZOZGM5aXh2MzdYSlctWHZjczdqcGV2QXd4VEs5NUNObWN0NkIzdWcyUzhLZG1IV0hveTMyMG1yMDE1N1o2Sk9IUXlBZURVLWFkM2toVkJwOGJYampnbUZPZDM4NnM?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQR0NHaDJBeGlUN3huU3E5YlpQeGR5eHJlcU53dUFmRnNjMmMxMmJGNm1fa3p2R0xsSkx6VHYwQ0R3WVZBeFBCMHBjUzAwaTBRd0UxTUFGZVVMckVtTlYzbVJMb2lycDRpdzRtUUowelk4TzJpMUczSFBMSkJrUkE3aERrYjNaV0FtQ0HSAY8BQVVfeXFMTkVsU2cyc0JwV2w2aHNNYlNHVWZUdmZIWFVxdHRxaWI1S1l6SVRBSjBpSjByT1dxcG9ueGItSHpjY09HQnB2Vk1CRDlhVjRmZmFiMnFWN2dDd0h1dWpsdW5pUHNtYy1kOTYxYjdkTnVqMzRoMzNfUWc4dVI0NzJTTjFrcVBHMDF3T2JSYTVROGc?oc=5",
         "score": 0
+      },
+      {
+        "title": "Building, disrupting, defending: Corey Thomas on tech today - Federal Reserve Bank of Boston",
+        "summary": "Building, disrupting, defending: Corey Thomas on tech today &nbsp;&nbsp; Federal Reserve Bank of Boston",
+        "publishedAt": "Wed, 02 Dec 2026 15:39:27 GMT",
+        "source": "Federal Reserve Bank of Boston",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQckljaERrLXhSVmZKX0VvYThiaElNS1E1cGlaeHE5OG1tR24xcjhhQ196V1YtdlAzU1Q2TDQ0bjV3MjJnRTlHZERGTk9wVTJFUUQ2dTdIVC1ITXB0QnB2R0R6QS04NzZsbEtmaWtaajNTbUYzUmJENTlZakFhZHdEY0FIQjR2eGhmV0dkMU1xUUt6WXozWE5mUkFmcFFlWkdKSzhUUnRMdkdMMEhoNmZoeWhtNmVDbWx0Q2ZPYktoZTRDZw?oc=5",
+        "score": 0
+      },
+      {
+        "title": "What is the Federal Reserve? A former Fed official explains - University of Rochester",
+        "summary": "What is the Federal Reserve? A former Fed official explains &nbsp;&nbsp; University of Rochester",
+        "publishedAt": "Tue, 01 Dec 2026 21:46:09 GMT",
+        "source": "University of Rochester",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOenhreWFud1lNY0FJTTVXOG16bjcyUnd2RHBFcHVtWE92VEtpazdMbzFhdGJKWTFiZldLeHpDc2F2RWlLcks3SXltQnBZUW1zaTNYdzZWaHNveWdESDhhSl9kV05ZRzBpemRaV3NlZ1lPYU9YQ3I5LUJmbzZDdGljYl9peWgtMnBPT0RoZlFGcHE5YTJtVnBtZ2NuNVFSMWdMcjNDUEVXZEY4YnBX?oc=5",
+        "score": 0
+      },
+      {
+        "title": "Dollar firm on Fed hike bets, yen at 161 puts Japan intervention in focus - Reuters",
+        "summary": "Dollar firm on Fed hike bets, yen at 161 puts Japan intervention in focus &nbsp;&nbsp; Reuters",
+        "publishedAt": "Wed, 02 Dec 2026 02:34:00 GMT",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLTYtTmwwRm14WmRmZkZWMTZUTjBrd084OW51RFpUSmw1TVloc2ZCXzJmc1cwdDFEQ1RWQ3NidHZwQ3pwTVF4RDFjYlZ3RGt2OWF4V0pnaGdSSmhSUW5ZSUZXR1daelFmUHlXYkp0eWFyakdNWlFEUFVvWlUwNlNwMFNwUDlpSW9yUXRsR3BrUTdGeThsdHVEdkx2a0tGQ2hPaWgxZVlIeko1clQ0T0xJSw?oc=5",
+        "score": -0.18
       }
     ]
   },
