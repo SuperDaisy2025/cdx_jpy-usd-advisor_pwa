@@ -1,5 +1,5 @@
 {
-  "generatedAtJst": "2026-12-03 03:12",
+  "generatedAtJst": "2026-12-04 07:04",
   "startingCapitalJpy": 1000000,
   "policy": {
     "basePair": "USD/JPY",
@@ -14,7 +14,7 @@
     "directionLabel": "中立",
     "confidence": 0.51,
     "summary": "中立を基本シナリオにします。トレンド、IMM、ニュースが拮抗しているため、最大50%の制約内でも動かす量は抑えています。",
-    "score": 0.017,
+    "score": 0.024,
     "reasons": [
       "直近のUSD/JPYは157.690で、1つ前の観測値からの勢いを0.00として評価しました。",
       "IMMの円ポジションは-84,200で、前週比の変化を0.09として売買比率に反映しました。",
@@ -114,31 +114,15 @@
   "news": {
     "provider": "Google News RSS",
     "summary": "ニュースは中立寄りです。",
-    "score": -0.072,
+    "score": -0.036,
     "items": [
       {
-        "title": "Yen Crumbles Past 160, Putting Markets on Intervention Watch - WSJ",
-        "summary": "Yen Crumbles Past 160, Putting Markets on Intervention Watch &nbsp;&nbsp; WSJ",
-        "publishedAt": "Wed, 02 Dec 2026 09:56:00 GMT",
-        "source": "WSJ",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMEFaZi1VMmd4ZGZ4Q1NxWG8xY3Bxc3AzTE84bVktZzQyc1h2eEd6czlpaUY2ZEN4NVZyZ08td0xrd0ZUZVlPdTZiUUh0Y0dyMV8wYndTQi1zLUNENng5TG5LRGFuaUY3SHQ1T2NjUVR6M0h1LXVrTGhDSGp4U1NsNngyZEY2UURkM21rMjdGTmtNMnNEeGszcTFvbzVpaWtndm1FVmU4RQ?oc=5",
+        "title": "Japan’s Waning Power to Defend Yen Raises Intervention Bar - Bloomberg.com",
+        "summary": "Japan’s Waning Power to Defend Yen Raises Intervention Bar &nbsp;&nbsp; Bloomberg.com",
+        "publishedAt": "Thu, 03 Dec 2026 21:34:32 GMT",
+        "source": "Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRUhTV1NUV1g0Nk96YXpYT1RCajhzZndjVjNhQ0tJWmZSdHh4Q05sUGdRb0s2Q0VyanQ1SFF3dE9rNjUxLTQwREM2aE5wano2ZVFPWVlhWExqdjZ0ZGdjQ1NEZUY0c2dxdnNZRzZzS3Q4SnppdjI1VGpieTNaZ3pJV1l1OFNUTFlkaWNXTXRiSkQzRnRtLVRnVV9CRTVZWG4yRy1EQU82Zmc4cFNDZkpvLQ?oc=5",
         "score": -0.18
-      },
-      {
-        "title": "Dollar holds near 21-month high on Fed bets as yen breaches 160 - CNBC",
-        "summary": "Dollar holds near 21-month high on Fed bets as yen breaches 160 &nbsp;&nbsp; CNBC",
-        "publishedAt": "Wed, 02 Dec 2026 04:36:00 GMT",
-        "source": "CNBC",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQR0NHaDJBeGlUN3huU3E5YlpQeGR5eHJlcU53dUFmRnNjMmMxMmJGNm1fa3p2R0xsSkx6VHYwQ0R3WVZBeFBCMHBjUzAwaTBRd0UxTUFGZVVMckVtTlYzbVJMb2lycDRpdzRtUUowelk4TzJpMUczSFBMSkJrUkE3aERrYjNaV0FtQ0HSAY8BQVVfeXFMTkVsU2cyc0JwV2w2aHNNYlNHVWZUdmZIWFVxdHRxaWI1S1l6SVRBSjBpSjByT1dxcG9ueGItSHpjY09HQnB2Vk1CRDlhVjRmZmFiMnFWN2dDd0h1dWpsdW5pUHNtYy1kOTYxYjdkTnVqMzRoMzNfUWc4dVI0NzJTTjFrcVBHMDF3T2JSYTVROGc?oc=5",
-        "score": 0
-      },
-      {
-        "title": "Building, disrupting, defending: Corey Thomas on tech today - Federal Reserve Bank of Boston",
-        "summary": "Building, disrupting, defending: Corey Thomas on tech today &nbsp;&nbsp; Federal Reserve Bank of Boston",
-        "publishedAt": "Wed, 02 Dec 2026 15:39:27 GMT",
-        "source": "Federal Reserve Bank of Boston",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQckljaERrLXhSVmZKX0VvYThiaElNS1E1cGlaeHE5OG1tR24xcjhhQ196V1YtdlAzU1Q2TDQ0bjV3MjJnRTlHZERGTk9wVTJFUUQ2dTdIVC1ITXB0QnB2R0R6QS04NzZsbEtmaWtaajNTbUYzUmJENTlZakFhZHdEY0FIQjR2eGhmV0dkMU1xUUt6WXozWE5mUkFmcFFlWkdKSzhUUnRMdkdMMEhoNmZoeWhtNmVDbWx0Q2ZPYktoZTRDZw?oc=5",
-        "score": 0
       },
       {
         "title": "What is the Federal Reserve? A former Fed official explains - University of Rochester",
@@ -149,12 +133,28 @@
         "score": 0
       },
       {
-        "title": "Dollar firm on Fed hike bets, yen at 161 puts Japan intervention in focus - Reuters",
-        "summary": "Dollar firm on Fed hike bets, yen at 161 puts Japan intervention in focus &nbsp;&nbsp; Reuters",
-        "publishedAt": "Wed, 02 Dec 2026 02:34:00 GMT",
+        "title": "US banks tap Fed repo facility for $65 billion as month-end funding pressure weighs - Reuters",
+        "summary": "US banks tap Fed repo facility for $65 billion as month-end funding pressure weighs &nbsp;&nbsp; Reuters",
+        "publishedAt": "Mon, 30 Nov 2026 22:57:32 GMT",
         "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLTYtTmwwRm14WmRmZkZWMTZUTjBrd084OW51RFpUSmw1TVloc2ZCXzJmc1cwdDFEQ1RWQ3NidHZwQ3pwTVF4RDFjYlZ3RGt2OWF4V0pnaGdSSmhSUW5ZSUZXR1daelFmUHlXYkp0eWFyakdNWlFEUFVvWlUwNlNwMFNwUDlpSW9yUXRsR3BrUTdGeThsdHVEdkx2a0tGQ2hPaWgxZVlIeko1clQ0T0xJSw?oc=5",
-        "score": -0.18
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWDZpdXRxbzJRVnNXcVlUbGN0dnk5Q0xsSzhxZWlQTnRZZXBIWGwwckJvTXRLTFBxODA5OVllT0N5alk1WnZJUDdSWEZqSWI4enJmMk5EdTM3eWJTeVBWMUMzLVdjTEJWQzV3eHZXdHpiQTVKQXRFSlduZHp0ZEZlYU5QNFZNclJ1UV9OZXZyMVdob1gySUlwYk10czhOWHZVT1I2UF9LdWJOZGtyOVZKRm5OT3NVYUhSbGNrQzVSYTNHZXFWRU1N?oc=5",
+        "score": 0
+      },
+      {
+        "title": "BPI Urges Federal Reserve to Clarify Stablecoin Prudential Treatment Under GENIUS Rules - Bank Policy Institute",
+        "summary": "BPI Urges Federal Reserve to Clarify Stablecoin Prudential Treatment Under GENIUS Rules &nbsp;&nbsp; Bank Policy Institute",
+        "publishedAt": "Tue, 01 Dec 2026 14:19:26 GMT",
+        "source": "Bank Policy Institute",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM091MnBTZ2JYV185OWVPX2ZFZ29wOWtwQmpkbEZUVDdiMjJLRF85NVVRTUxUM1huS1JvaElsRUNmRmRlVVB3M21BYl9rYTF0d3ZjU0VNejVVLW9vbk5uVk04bmx4Mjg2amRXR1BjMFNNUHFETFRPZzZFQjdxeHplbFo4WmtPZUZYUHBrVThLaWthWVI4cDZjX0hhRWJiNUthc214NkZHUQ?oc=5",
+        "score": 0
+      },
+      {
+        "title": "House Panel Split on Push to Loosen Bank Supervision - Legis1",
+        "summary": "House Panel Split on Push to Loosen Bank Supervision &nbsp;&nbsp; Legis1",
+        "publishedAt": "Thu, 03 Dec 2026 14:19:21 GMT",
+        "source": "Legis1",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBiSm9FWld4SWNaeGU5NkxVQTBfaDh0WnN4bllzdld3NmhJXzY2TGYzamxZOTg3dERnSVVxZnFFWFFIamZtZmgtY0JQVHI5TzRGVjE5eXo5TEVIYVViVmxCRy1qZ0tZMHgxVmt3cTV4S3RQaGNfdVdPdXo2V3FxZw?oc=5",
+        "score": 0
       }
     ]
   },
