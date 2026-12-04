@@ -1,5 +1,5 @@
 {
-  "generatedAtJst": "2026-12-04 07:04",
+  "generatedAtJst": "2026-12-04 20:30",
   "startingCapitalJpy": 1000000,
   "policy": {
     "basePair": "USD/JPY",
@@ -14,18 +14,18 @@
     "directionLabel": "中立",
     "confidence": 0.51,
     "summary": "中立を基本シナリオにします。トレンド、IMM、ニュースが拮抗しているため、最大50%の制約内でも動かす量は抑えています。",
-    "score": 0.024,
+    "score": 0.032,
     "reasons": [
       "直近のUSD/JPYは157.690で、1つ前の観測値からの勢いを0.00として評価しました。",
       "IMMの円ポジションは-84,200で、前週比の変化を0.09として売買比率に反映しました。",
       "ニュースは中立寄りです。",
-      "レバレッジなし、最大移動比率50%のルールにより、今回の推奨比率は1%です。"
+      "レバレッジなし、最大移動比率50%のルールにより、今回の推奨比率は2%です。"
     ]
   },
   "recommendation": {
     "action": "HOLD",
-    "allocationRatio": 0.01,
-    "moveAmountJpy": 10000,
+    "allocationRatio": 0.02,
+    "moveAmountJpy": 20000,
     "cashJpyAfterTrade": 1000000,
     "usdAfterTrade": 0
   },
@@ -88,8 +88,8 @@
     {
       "timeJst": "2026-06-28 08:00",
       "action": "様子見",
-      "ratio": 0.01,
-      "amountJpy": 10000,
+      "ratio": 0.02,
+      "amountJpy": 20000,
       "usdJpy": 157.69,
       "totalJpy": 1000000
     }
@@ -114,8 +114,24 @@
   "news": {
     "provider": "Google News RSS",
     "summary": "ニュースは中立寄りです。",
-    "score": -0.036,
+    "score": 0,
     "items": [
+      {
+        "title": "Yen Risks Further Slide as Payrolls Loom After US-Japan Talks - Bloomberg.com",
+        "summary": "Yen Risks Further Slide as Payrolls Loom After US-Japan Talks &nbsp;&nbsp; Bloomberg.com",
+        "publishedAt": "Fri, 04 Dec 2026 03:02:00 GMT",
+        "source": "Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUnlteWlFcTdDZXpFZXZGc2lZSE5tOGRNbjBkcWVHU0VweDdxdEVDLUZnTnRaYTNTYzhCN0dMLTZrbWlBTGk5NTVJT2dWRUQwRG14VWlBdVJhQnZXQ2duQ1A1dGgwc1hKMkJONE9mMm43U0RSTVo5TTVSb085bDdqZi1UQVJ1eXRPNkxmWkdBOFN5dC0wc1dyVnY2eHV3bXg0bUNYbkJldERFVGNoU29seFl3?oc=5",
+        "score": 0
+      },
+      {
+        "title": "India surprises with outsized hike, stays hawkish as inflation risks grow - Reuters",
+        "summary": "India surprises with outsized hike, stays hawkish as inflation risks grow &nbsp;&nbsp; Reuters",
+        "publishedAt": "Fri, 04 Dec 2026 07:58:44 GMT",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX1ExVElCOGptSnllTFctYW9FSVMyNVVlS1h2NHBKUThUc1o2YXNsMmtEYjM5RnYzeG5zTHl4SDczbmtMc05yRmR0V2x1UnR6Zy1NMHNpY2tnTG83SXhPMGN5c2phTTYxUTFQLVJsU1libkh1SXZ5M1BnYkpZcEZOQkJPWE11cEpSMnZhRVZjWFlJZVRUbTNEaHgxb2lodWlncGlpSnB1a0ppby10YVJrS1pPSm9RY3Fza2ZUaFhwdlRTNERKM0MyNGhFQ3gyZw?oc=5",
+        "score": 0.18
+      },
       {
         "title": "Japan’s Waning Power to Defend Yen Raises Intervention Bar - Bloomberg.com",
         "summary": "Japan’s Waning Power to Defend Yen Raises Intervention Bar &nbsp;&nbsp; Bloomberg.com",
@@ -123,22 +139,6 @@
         "source": "Bloomberg.com",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRUhTV1NUV1g0Nk96YXpYT1RCajhzZndjVjNhQ0tJWmZSdHh4Q05sUGdRb0s2Q0VyanQ1SFF3dE9rNjUxLTQwREM2aE5wano2ZVFPWVlhWExqdjZ0ZGdjQ1NEZUY0c2dxdnNZRzZzS3Q4SnppdjI1VGpieTNaZ3pJV1l1OFNUTFlkaWNXTXRiSkQzRnRtLVRnVV9CRTVZWG4yRy1EQU82Zmc4cFNDZkpvLQ?oc=5",
         "score": -0.18
-      },
-      {
-        "title": "What is the Federal Reserve? A former Fed official explains - University of Rochester",
-        "summary": "What is the Federal Reserve? A former Fed official explains &nbsp;&nbsp; University of Rochester",
-        "publishedAt": "Tue, 01 Dec 2026 21:46:09 GMT",
-        "source": "University of Rochester",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOenhreWFud1lNY0FJTTVXOG16bjcyUnd2RHBFcHVtWE92VEtpazdMbzFhdGJKWTFiZldLeHpDc2F2RWlLcks3SXltQnBZUW1zaTNYdzZWaHNveWdESDhhSl9kV05ZRzBpemRaV3NlZ1lPYU9YQ3I5LUJmbzZDdGljYl9peWgtMnBPT0RoZlFGcHE5YTJtVnBtZ2NuNVFSMWdMcjNDUEVXZEY4YnBX?oc=5",
-        "score": 0
-      },
-      {
-        "title": "US banks tap Fed repo facility for $65 billion as month-end funding pressure weighs - Reuters",
-        "summary": "US banks tap Fed repo facility for $65 billion as month-end funding pressure weighs &nbsp;&nbsp; Reuters",
-        "publishedAt": "Mon, 30 Nov 2026 22:57:32 GMT",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWDZpdXRxbzJRVnNXcVlUbGN0dnk5Q0xsSzhxZWlQTnRZZXBIWGwwckJvTXRLTFBxODA5OVllT0N5alk1WnZJUDdSWEZqSWI4enJmMk5EdTM3eWJTeVBWMUMzLVdjTEJWQzV3eHZXdHpiQTVKQXRFSlduZHp0ZEZlYU5QNFZNclJ1UV9OZXZyMVdob1gySUlwYk10czhOWHZVT1I2UF9LdWJOZGtyOVZKRm5OT3NVYUhSbGNrQzVSYTNHZXFWRU1N?oc=5",
-        "score": 0
       },
       {
         "title": "BPI Urges Federal Reserve to Clarify Stablecoin Prudential Treatment Under GENIUS Rules - Bank Policy Institute",
@@ -149,11 +149,11 @@
         "score": 0
       },
       {
-        "title": "House Panel Split on Push to Loosen Bank Supervision - Legis1",
-        "summary": "House Panel Split on Push to Loosen Bank Supervision &nbsp;&nbsp; Legis1",
-        "publishedAt": "Thu, 03 Dec 2026 14:19:21 GMT",
-        "source": "Legis1",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBiSm9FWld4SWNaeGU5NkxVQTBfaDh0WnN4bllzdld3NmhJXzY2TGYzamxZOTg3dERnSVVxZnFFWFFIamZtZmgtY0JQVHI5TzRGVjE5eXo5TEVIYVViVmxCRy1qZ0tZMHgxVmt3cTV4S3RQaGNfdVdPdXo2V3FxZw?oc=5",
+        "title": "Monetary Policy - Federal Reserve (.gov)",
+        "summary": "Monetary Policy &nbsp;&nbsp; Federal Reserve (.gov)",
+        "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
+        "source": "Federal Reserve (.gov)",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92VDNIRjQ1Wk9RMzBEV3dQS1FTcnh4X0dtTXhXaEZTTGc5S01NY0lWX0hIaFNyNTAyeVpqdnNVYVZ2Tnl5MFRvdURiWlFaOEVEcFhtTlBYbjJaV3o3S3c?oc=5",
         "score": 0
       }
     ]
