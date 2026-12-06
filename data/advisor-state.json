@@ -1,5 +1,5 @@
 {
-  "generatedAtJst": "2026-12-05 13:18",
+  "generatedAtJst": "2026-12-06 12:54",
   "startingCapitalJpy": 1000000,
   "policy": {
     "basePair": "USD/JPY",
@@ -14,18 +14,18 @@
     "directionLabel": "中立",
     "confidence": 0.51,
     "summary": "中立を基本シナリオにします。トレンド、IMM、ニュースが拮抗しているため、最大50%の制約内でも動かす量は抑えています。",
-    "score": 0.032,
+    "score": 0.017,
     "reasons": [
       "直近のUSD/JPYは157.690で、1つ前の観測値からの勢いを0.00として評価しました。",
       "IMMの円ポジションは-84,200で、前週比の変化を0.09として売買比率に反映しました。",
       "ニュースは中立寄りです。",
-      "レバレッジなし、最大移動比率50%のルールにより、今回の推奨比率は2%です。"
+      "レバレッジなし、最大移動比率50%のルールにより、今回の推奨比率は1%です。"
     ]
   },
   "recommendation": {
     "action": "HOLD",
-    "allocationRatio": 0.02,
-    "moveAmountJpy": 20000,
+    "allocationRatio": 0.01,
+    "moveAmountJpy": 10000,
     "cashJpyAfterTrade": 1000000,
     "usdAfterTrade": 0
   },
@@ -88,8 +88,8 @@
     {
       "timeJst": "2026-06-28 08:00",
       "action": "様子見",
-      "ratio": 0.02,
-      "amountJpy": 20000,
+      "ratio": 0.01,
+      "amountJpy": 10000,
       "usdJpy": 157.69,
       "totalJpy": 1000000
     }
@@ -114,14 +114,38 @@
   "news": {
     "provider": "Google News RSS",
     "summary": "ニュースは中立寄りです。",
-    "score": 0,
+    "score": -0.072,
     "items": [
       {
-        "title": "Yen Risks Further Slide as Payrolls Loom After US-Japan Talks - Bloomberg.com",
-        "summary": "Yen Risks Further Slide as Payrolls Loom After US-Japan Talks &nbsp;&nbsp; Bloomberg.com",
-        "publishedAt": "Fri, 04 Dec 2026 11:32:53 GMT",
+        "title": "Japan’s Waning Power to Defend Yen Raises Intervention Bar - Bloomberg.com",
+        "summary": "Japan’s Waning Power to Defend Yen Raises Intervention Bar &nbsp;&nbsp; Bloomberg.com",
+        "publishedAt": "Thu, 03 Dec 2026 21:34:32 GMT",
         "source": "Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUnlteWlFcTdDZXpFZXZGc2lZSE5tOGRNbjBkcWVHU0VweDdxdEVDLUZnTnRaYTNTYzhCN0dMLTZrbWlBTGk5NTVJT2dWRUQwRG14VWlBdVJhQnZXQ2duQ1A1dGgwc1hKMkJONE9mMm43U0RSTVo5TTVSb085bDdqZi1UQVJ1eXRPNkxmWkdBOFN5dC0wc1dyVnY2eHV3bXg0bUNYbkJldERFVGNoU29seFl3?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRUhTV1NUV1g0Nk96YXpYT1RCajhzZndjVjNhQ0tJWmZSdHh4Q05sUGdRb0s2Q0VyanQ1SFF3dE9rNjUxLTQwREM2aE5wano2ZVFPWVlhWExqdjZ0ZGdjQ1NEZUY0c2dxdnNZRzZzS3Q4SnppdjI1VGpieTNaZ3pJV1l1OFNUTFlkaWNXTXRiSkQzRnRtLVRnVV9CRTVZWG4yRy1EQU82Zmc4cFNDZkpvLQ?oc=5",
+        "score": -0.18
+      },
+      {
+        "title": "Yen Again Facing Intervention Risk Ahead of Fed, BOJ Meetings - WSJ",
+        "summary": "Yen Again Facing Intervention Risk Ahead of Fed, BOJ Meetings &nbsp;&nbsp; WSJ",
+        "publishedAt": "Fri, 04 Dec 2026 05:05:00 GMT",
+        "source": "WSJ",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSFpRN0tnZ3JXOU02T29DVkVTenhJZEFKakFXTUlQTW1uTVBlUWptR1ZpOXpoSG1vaUpmeHlrdC0yU0pnVWk3VTdlSUdvWnl6ZHVyLVc2UUsxaDZfQjZQLXllcVc3R1lZYlFUVzlPUDExZ2RvNnVGRWFzcjJWRl82VzBlRWtvRnp6WWpjdDBJX1ZYWjBLQjlYM3BPWlZZWnROdHR1TFdKV2tEVnJB?oc=5",
+        "score": -0.18
+      },
+      {
+        "title": "Making Missing Markets: Catalyzing Capital and Igniting Innovation - Federal Reserve Bank of New York",
+        "summary": "Making Missing Markets: Catalyzing Capital and Igniting Innovation &nbsp;&nbsp; Federal Reserve Bank of New York",
+        "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
+        "source": "Federal Reserve Bank of New York",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPblE2b1lhT0VscmhqWHlpOWZJendmRmlQZFFPVUZFc0JENk1SODRoclpqc0QtWk14dXB4TkZNaEpPaF83VVBsb2VvekhOQjl6X0IyNWpxdDVscm05OUxJZHRkYzFUa2s0UG1vLVhZVl9kRHBBVHlTOENfSUxIdlBpQ1hfdw?oc=5",
+        "score": 0
+      },
+      {
+        "title": "Tenth District Beige Book - Kansas City Fed",
+        "summary": "Tenth District Beige Book &nbsp;&nbsp; Kansas City Fed",
+        "publishedAt": "Wed, 25 Nov 2026 08:00:00 GMT",
+        "source": "Kansas City Fed",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSEVoRlV1TG5idllmUUJMUG5oMEhZaE1ORjY4VldSQV9JTE9iZlQ3TUhGRjRNSVIxU2QxcWZyWmVpclRENEh5bFlaQm9wYXRNcF9HQWVIVnhPeW5Xa25tcmJkNkwwc0xnN0RFS2FHQUNqS3dPZEh2WFdoc3lUNkJ0dA?oc=5",
         "score": 0
       },
       {
@@ -130,30 +154,6 @@
         "publishedAt": "Fri, 04 Dec 2026 15:46:51 GMT",
         "source": "ABA Banking Journal",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcjFYSE1HYm1FN0s2dDVOenozbWVxU0k2YVRYcXZtOTBXRUdCR0drMlhWT054NjcyaVVhWElXZFA1RDhYMm9ReFpUbUlHRUNRbkhKYndYT1JKWl9HelRXTndUTFk0RmtFNENUVXVUMEtTZFBrN0pLU2RJalJwT1Q1dUhGVHZiNEhYUS0wQnJ3MjZydw?oc=5",
-        "score": 0
-      },
-      {
-        "title": "Otteson appointed general counsel at Minneapolis Fed - Federal Reserve Bank of Minneapolis",
-        "summary": "Otteson appointed general counsel at Minneapolis Fed &nbsp;&nbsp; Federal Reserve Bank of Minneapolis",
-        "publishedAt": "Thu, 03 Dec 2026 08:00:00 GMT",
-        "source": "Federal Reserve Bank of Minneapolis",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYnFwTUtXalJ3Z3BkcHhOeS1ELVF4UVprdW9PNk1jYmVZaXpObVktUnliLUNiWkc1NzNpd2xITmJDcXRUZ3AtNTlfUGtNV04wNzhBQUMxU1J6SGM4QzNoaUw5U05GY09FcDBTaVBZeExJc2FjQzBJay13SjhkcDQ1SU9TSlZQaE5ldTRvdGJJd01mWF9XUmFkMTFURVhXcGdldWtzQg?oc=5",
-        "score": 0
-      },
-      {
-        "title": "Treasury’s Bessent, Japan Finance Minister Katayama Discuss Yen Outlook - WSJ",
-        "summary": "Treasury’s Bessent, Japan Finance Minister Katayama Discuss Yen Outlook &nbsp;&nbsp; WSJ",
-        "publishedAt": "Thu, 03 Dec 2026 16:43:00 GMT",
-        "source": "WSJ",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaWtFSE0tR2F2OXY2alVJRTZvNXVOZW03N2xOYWkxd2Y5RWo4QlFOZW5YTmhxVl9hbG9yLUYyeVhFV0VoLXhYWF8zMDU1bmNBcFVBd09Tb0RDNXBpenBXLXNTdWxEM2RzYzRpZW1wckRyS0tlaG5IWV9tbk9QQnFfa0ZjcExSU01yRVN1ZzVNT1JOQWw5UlhNMC03eVZqM2oxbDd5T1dzQ2JHZk15R3drYXNjMXR5WTBPQm5SX0R6cw?oc=5",
-        "score": 0
-      },
-      {
-        "title": "A final rate reckoning - Reuters",
-        "summary": "A final rate reckoning &nbsp;&nbsp; Reuters",
-        "publishedAt": "Fri, 04 Dec 2026 10:48:53 GMT",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORGllNkh0WjNFNDlrYnRiVTdnanAwWTAwOTNkSFAwNHp5UGRuMmRBYVo3eElMZlU5Umt2bXJzR0RaQXdMUnc5X1hNS2g2UXhJbDEyaXNFdDBxOFJZMG1ueG9NQkRsUXJzWlkyc0tERlRvNHlxbW9nWkhfWTJ5SGJ5VVZTWWdWZ2dYTnlaVg?oc=5",
         "score": 0
       }
     ]
