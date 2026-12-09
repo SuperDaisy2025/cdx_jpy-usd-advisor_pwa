@@ -1,5 +1,5 @@
 {
-  "generatedAtJst": "2026-12-08 17:10",
+  "generatedAtJst": "2026-12-09 16:39",
   "startingCapitalJpy": 1000000,
   "policy": {
     "basePair": "USD/JPY",
@@ -14,7 +14,7 @@
     "directionLabel": "中立",
     "confidence": 0.51,
     "summary": "中立を基本シナリオにします。トレンド、IMM、ニュースが拮抗しているため、最大50%の制約内でも動かす量は抑えています。",
-    "score": 0.039,
+    "score": 0.032,
     "reasons": [
       "直近のUSD/JPYは157.690で、1つ前の観測値からの勢いを0.00として評価しました。",
       "IMMの円ポジションは-84,200で、前週比の変化を0.09として売買比率に反映しました。",
@@ -114,47 +114,47 @@
   "news": {
     "provider": "Google News RSS",
     "summary": "ニュースは中立寄りです。",
-    "score": 0.036,
+    "score": 0,
     "items": [
       {
-        "title": "BOJ set to raise rates in December, cautious of back-to-back hike, sources say - Reuters",
-        "summary": "BOJ set to raise rates in December, cautious of back-to-back hike, sources say &nbsp;&nbsp; Reuters",
-        "publishedAt": "Mon, 07 Dec 2026 08:03:23 GMT",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQXZPYXJMamltcnl6bFN4TkRWaExFdG1Vd3RVY3VzN0ZDZmt6RHBNajdBb3RIenVZRHlFd3Q5cmRESG1jSVdac1pWQ2RmV3hTVGl6MzFWN1ZNUS1QM3VrMktVZ1ZkRzZBcmVYTzNOOTlfMEtoaDZrakU1YjRRNmppZUV4bk43RVVXdndhcjlLTDh1WFlOalNxaW9zcEgwbElfdmV6Y2ZUS3Rxeno4UnJjc0hR?oc=5",
+        "title": "The Federal Reserve is poised to hike interest rates for the second time this year - NBC News",
+        "summary": "The Federal Reserve is poised to hike interest rates for the second time this year &nbsp;&nbsp; NBC News",
+        "publishedAt": "Wed, 09 Dec 2026 00:00:00 GMT",
+        "source": "NBC News",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQi16NEhEbktQSjFHNmcwRVdPOVUzTUpaMzRKcE9JY1hTX1pfZUpIODVNdWJQWURYaDRzTFZXenNtQWNTeWM3QXplT3Jrdlo1RE5MQnNqN0xEY1VJYTRlU1pwaDNvZXpLMURqdS0tTzgwQl9rVUFLYzI1ckEyVXQyVzRwY2tzcXRXYjZiSzRndHdWdVFQa3FuV2pVUC0tdk0?oc=5",
         "score": 0
       },
       {
-        "title": "FSU finance expert available for interviews on Federal Reserve’s 2027 economic outlook - Florida State University News",
-        "summary": "FSU finance expert available for interviews on Federal Reserve’s 2027 economic outlook &nbsp;&nbsp; Florida State University News",
-        "publishedAt": "Mon, 07 Dec 2026 15:02:07 GMT",
-        "source": "Florida State University News",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOamVwTlEzTDBMRE9zNVY0RVlmOF9FeWpuMnlleFRESUMwdHdVZFBnRndrYzJkczFvUjU1YW8wTFlQSUFHbFp2S0ZYLXE0RnV5VlFYcGJWTVFXSll1SEJmbVAtY0gySGRaRFhqQldEUTExc0g1TVQ1cGVQZ0dvR0VyRjc0VzdVY0VXbWJwZlA5VWdUUnMzSWh6Z1ZnYXhMUVdpVXVwN1phUnB6dGJJWEdWTTBtMGY0MUZJUjdYZ0hxMG95Uko4MEpWN2RpMDNwX0o4bzJJbA?oc=5",
+        "title": "Trump reportedly emails Federal Reserve governors directly to press for lower interest rates - ABC News - Breaking News, Latest News and Videos",
+        "summary": "Trump reportedly emails Federal Reserve governors directly to press for lower interest rates &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
+        "publishedAt": "Wed, 09 Dec 2026 06:33:45 GMT",
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaEJuVnNoUXpWLTFSSWNSX3g3WFgtN0VnR3NYeTNnUHFQelp0NzZfMzFzNjNwRjdZbGZ2bG50MzJuazdtalEtOE9GVDVEWFBwZDVJeDAyci1YVTBETmZnUXQ5c3JHbXdhYlJRX3E3aHNheFl3UzNIR1hyeW1aNERFYVk4S2o3YUVndzg5RkxScTVIVU5MWE5VQjFtMUpiMmdNamxGLUVrdWtnMUtYZHY3VTFYWdIBuAFBVV95cUxOdTVjTUF1b3NMci1kZzlxay1yekxlZG9BVGdoY1VuUkVnUjhwekRPM1l4RXRiY1VmUnBSbXdXVkh6YTRmbzhoVVBEa2xtR2ZlNFVyWmEzNnluV0p2Y0VLeWM0QWNHNFkzNkZPbUYyeFlMWTZJS2xOUW9NbzFENWhnV1dWZlk5dWxkQ0tFSG5fVjBVSmdLX3VWSkZ3bHhYaE9CLU9UMU12T05GOVdYbXVfb1NISW5hendT?oc=5",
         "score": 0
       },
       {
-        "title": "Speech by Vice Chair for Supervision Bowman on modernizing banking supervision: a shared agenda for the Americas - Federal Reserve (.gov)",
-        "summary": "Speech by Vice Chair for Supervision Bowman on modernizing banking supervision: a shared agenda for the Americas &nbsp;&nbsp; Federal Reserve (.gov)",
-        "publishedAt": "Wed, 25 Nov 2026 08:00:00 GMT",
-        "source": "Federal Reserve (.gov)",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03Mkd3YWZlb04wQkQ1M1hFUDU1a1VvUHAxOHhSTlo3Z05rbEtfUFBITHRwZkN0MnJUT1dkOHJtZmN1bThIc2pueWZtUFA3eENOdV9SdEtaSGNyaHhlczRjd0ViY1M5MWVSdkg3V1ZJOERiWVN6dEhB?oc=5",
+        "title": "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision - PBS",
+        "summary": "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision &nbsp;&nbsp; PBS",
+        "publishedAt": "Tue, 08 Dec 2026 20:47:32 GMT",
+        "source": "PBS",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObWVXc3J1eTZPWFp3NlNBbFRVS1dRZkJOUy1RUkw1dlpMU3paWDNwcW53WGNwX29TN29QR2lFaF9adDUtU3A3bEp3MGl6bTc2LU1YWXR4MmY4U0VJT3RnRlBBOWp3MFNaOWdpU1luTlBHR1lLQ0owcmNIMGFVM0M0THNwbmxUMURfYlpYNDI1SC02Vm1PSVhsRmI4OHNEanFFakNWXy1kNm9nY0MzdGlYTGlIR25mWld4R0h0dEFCOTDSAcYBQVVfeXFMTTREZThJS0JBd3hRVElpOGVoVEctTGc5VFoteGxxdmYzaHVVTzF0WHFxVFEtdGh1eTVYeHZuQkxfaU1wLUJnc1N2Rzk4czJpWlcyemJKTi1qSzY2cnljcjgxdHdwUFJNeTZKNlBpMDBJMFdMV1N2VzYxZmkxNzhJNDBqQUhfZ21rRERjRWtIYVdrcDQ4cEVRdnJ5dTM5aGNHdGtOeXYyQ3ZlZnlDLWZKb3poNnQ3OTNQQUoxZTlTVDVRVFNmNXNn?oc=5",
         "score": 0
       },
       {
-        "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder - CNBC",
-        "summary": "The Fed's looming interest rate increase is the easy part. What comes next will be harder &nbsp;&nbsp; CNBC",
-        "publishedAt": "Mon, 07 Dec 2026 20:42:19 GMT",
-        "source": "CNBC",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQcmJSeFRTVE1NQ08wOWFLcnlQcE92RjhCcnlGR2t6YjBiZEF1dGd6YVVzaHR0Z3g1VVBBY0JCWDN6NnZjTVJHRUlFaUdiMkY3NDA1SENlemZJY2VsSHhZd051djBha09lN2dGUW5RcUJkck1ta0VaWnNmNkzSAYIBQVVfeXFMT3JEQi1zV19nV00tVmxueERrTHhIYkJGSmlORWp5dXJJRDB3MExsMWFHLVRydUNIMjFtN0tyZHZUNVRUUXR3cG95Y2hMYlp2X05JaXhpczB0Q1JGYnkxSGtVMjRZenNpbVM4ZG5TOUt0WW9yUmh1RWxqQkJtaWswUVl5QQ?oc=5",
+        "title": "Federal Reserve Capital Rules Will Harm Economic Growth, Community Banks, Small Businesses, and Main Street Americans - Better Markets",
+        "summary": "Federal Reserve Capital Rules Will Harm Economic Growth, Community Banks, Small Businesses, and Main Street Americans &nbsp;&nbsp; Better Markets",
+        "publishedAt": "Tue, 08 Dec 2026 17:16:09 GMT",
+        "source": "Better Markets",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTTlXbEJ5OHZNMV8xTmtPVWtzMUFWZV9nUU1jc1RFSENXdlVMeEYxVDA1VXZKRXJiZXNReWpCRm9ueUJhdDdsaWpQM2xzNFR0bEpCQmdYeWl2SnZDTmhCbVl6MVp2U1pTLWdaVjlISzFHLVA4V1N6dmdCV0VFams5YWN1TUR1bWxIaUZJNzM0cjZlcEdMSl9BQ0J6eFpUSk8tcV9xUGFXNEFVM3IwakczdTRLZENlZGVsemZpb0NPQk9hUVZ3bDRUcHVMQkpGeVRudGdzSUJOcjNFS0JVYTNSY3lnYnk?oc=5",
         "score": 0
       },
       {
-        "title": "Dollar eases before likely Fed rate hike this week - Yahoo Finance",
-        "summary": "Dollar eases before likely Fed rate hike this week &nbsp;&nbsp; Yahoo Finance",
-        "publishedAt": "Mon, 07 Dec 2026 15:26:13 GMT",
-        "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS1BKQk55T3NJaDFzcnV4eHVLQk4tUXlBelRhREt1SkJkenp5SlVMMUppWWlJTWFUaHNvR1VESHZXQlQ4WjBOaWsyRVRhVTNwR1FCT1VaaUZnV202LTRiTWlnNkt2WFN0T2RWV29FNzZ0cEdDUnoyMGlERWhPVUljNTdFZjRoQWR1bGI0UnN5dGpoQXZwU09ORjhPdU5HZHBQWXc?oc=5",
-        "score": 0.18
+        "title": "The Fed is expected to raise interest rates on Wednesday. How many more hikes could follow in 2027? - CBS News",
+        "summary": "The Fed is expected to raise interest rates on Wednesday. How many more hikes could follow in 2027? &nbsp;&nbsp; CBS News",
+        "publishedAt": "Tue, 08 Dec 2026 16:47:26 GMT",
+        "source": "CBS News",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TMzlhNmo2dGZmWEtkd3RYQjA2aWdSTjVpNi1TN2JjOGNSSFJWWnVNOTVlUDN6MXlROUViV2xpSGo5V3lPZUdWckRMNE1TQVRFVlY2Y3F3OE5wVEpMSnpHMk9SRUpuS0tvTGVaWlgzalBEMTd2TUFvS1J0SjhCdw?oc=5",
+        "score": 0
       }
     ]
   },
