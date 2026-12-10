@@ -1,5 +1,5 @@
 {
-  "generatedAtJst": "2026-12-09 16:39",
+  "generatedAtJst": "2026-12-10 20:15",
   "startingCapitalJpy": 1000000,
   "policy": {
     "basePair": "USD/JPY",
@@ -14,18 +14,18 @@
     "directionLabel": "中立",
     "confidence": 0.51,
     "summary": "中立を基本シナリオにします。トレンド、IMM、ニュースが拮抗しているため、最大50%の制約内でも動かす量は抑えています。",
-    "score": 0.032,
+    "score": 0.024,
     "reasons": [
       "直近のUSD/JPYは157.690で、1つ前の観測値からの勢いを0.00として評価しました。",
       "IMMの円ポジションは-84,200で、前週比の変化を0.09として売買比率に反映しました。",
       "ニュースは中立寄りです。",
-      "レバレッジなし、最大移動比率50%のルールにより、今回の推奨比率は2%です。"
+      "レバレッジなし、最大移動比率50%のルールにより、今回の推奨比率は1%です。"
     ]
   },
   "recommendation": {
     "action": "HOLD",
-    "allocationRatio": 0.02,
-    "moveAmountJpy": 20000,
+    "allocationRatio": 0.01,
+    "moveAmountJpy": 10000,
     "cashJpyAfterTrade": 1000000,
     "usdAfterTrade": 0
   },
@@ -88,8 +88,8 @@
     {
       "timeJst": "2026-06-28 08:00",
       "action": "様子見",
-      "ratio": 0.02,
-      "amountJpy": 20000,
+      "ratio": 0.01,
+      "amountJpy": 10000,
       "usdJpy": 157.69,
       "totalJpy": 1000000
     }
@@ -114,46 +114,46 @@
   "news": {
     "provider": "Google News RSS",
     "summary": "ニュースは中立寄りです。",
-    "score": 0,
+    "score": -0.036,
     "items": [
       {
-        "title": "The Federal Reserve is poised to hike interest rates for the second time this year - NBC News",
-        "summary": "The Federal Reserve is poised to hike interest rates for the second time this year &nbsp;&nbsp; NBC News",
-        "publishedAt": "Wed, 09 Dec 2026 00:00:00 GMT",
-        "source": "NBC News",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQi16NEhEbktQSjFHNmcwRVdPOVUzTUpaMzRKcE9JY1hTX1pfZUpIODVNdWJQWURYaDRzTFZXenNtQWNTeWM3QXplT3Jrdlo1RE5MQnNqN0xEY1VJYTRlU1pwaDNvZXpLMURqdS0tTzgwQl9rVUFLYzI1ckEyVXQyVzRwY2tzcXRXYjZiSzRndHdWdVFQa3FuV2pVUC0tdk0?oc=5",
+        "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
+        "summary": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts &nbsp;&nbsp; CNBC",
+        "publishedAt": "Wed, 09 Dec 2026 02:55:00 GMT",
+        "source": "CNBC",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BRUstVHctSk5KTGNkMEpFSGZ4c05kSm5KQUNXSU5Fc3B3X3RyNWRkbDZ0N1g0bWZ2NVdmY19DYjNHa0xROWs2eVlZUVA3Z3hadm1PMTRzRHhXQnJPSkN2NHpBRmtRQl90Q2NDSlNVY1FFMjJOZkd1MXpVYUZoM03SAYQBQVVfeXFMTVhDMy1Uck9JQmpjdmhWUXVINGo5d3ZrbFdPQWE3UHAyaXlTcEc2bTRKanlHNWgzemQwQWZtblFGWXhtSmF0emNqcHpzd042d1dlUE5GOVdSS1pzdDRRdUMwRm1Pall5QlNEQ0JQUjdIbnNkMGF6MjQ0cTNRdWxsNVpxX0VG?oc=5",
+        "score": -0.18
+      },
+      {
+        "title": "US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera",
+        "summary": "US Federal Reserve raises interest rates in final meeting of the year &nbsp;&nbsp; Al Jazeera",
+        "publishedAt": "Thu, 10 Dec 2026 00:53:05 GMT",
+        "source": "Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNFpzM1FSZW9pRkdTZFYyVHVOMklHdGM1bkJIZ1pSWlRULWtSdTJhWmtUWmgyMDZ0MmRIcXd5V20wRzVfWWdRbjFoYkZVZnN6bW1JcFZxUlc4dFVKVjAwV1M0eHNTQmpMMmNKTHhjZ0ZiVC03ODFsZEZIRDV0aXlJNkppM2QxTFJwSFoyWTJhbHh0Z2cwS1ZpUEtlZ1p1c01FM2dGb1NZY0VQU0NxS192WVVpd9IBuAFBVV95cUxPSmF5TWpfTEczR3hBaFAyZmdDc0hkQjB0bHJsa19jYkJmbGc2ajNRS1BKbmJLV2R6OUtjampCZlIzTjJzckRjQzBYSzBmbjR3N1dNU3BZc2t0eWtCelBrZ2RjN1lrZ3NXT3lreHRaVF9nNEczcEpYWm1HSnZxLUhoMmtrTHp2aUlfWWJ0MUowSXFTYS1pbGVUVGlqYzd0a3Eya29zYTJFc2ZLSVlXWXUwdmkya0N4R3d5?oc=5",
         "score": 0
       },
       {
-        "title": "Trump reportedly emails Federal Reserve governors directly to press for lower interest rates - ABC News - Breaking News, Latest News and Videos",
-        "summary": "Trump reportedly emails Federal Reserve governors directly to press for lower interest rates &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
-        "publishedAt": "Wed, 09 Dec 2026 06:33:45 GMT",
-        "source": "ABC News - Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaEJuVnNoUXpWLTFSSWNSX3g3WFgtN0VnR3NYeTNnUHFQelp0NzZfMzFzNjNwRjdZbGZ2bG50MzJuazdtalEtOE9GVDVEWFBwZDVJeDAyci1YVTBETmZnUXQ5c3JHbXdhYlJRX3E3aHNheFl3UzNIR1hyeW1aNERFYVk4S2o3YUVndzg5RkxScTVIVU5MWE5VQjFtMUpiMmdNamxGLUVrdWtnMUtYZHY3VTFYWdIBuAFBVV95cUxOdTVjTUF1b3NMci1kZzlxay1yekxlZG9BVGdoY1VuUkVnUjhwekRPM1l4RXRiY1VmUnBSbXdXVkh6YTRmbzhoVVBEa2xtR2ZlNFVyWmEzNnluV0p2Y0VLeWM0QWNHNFkzNkZPbUYyeFlMWTZJS2xOUW9NbzFENWhnV1dWZlk5dWxkQ0tFSG5fVjBVSmdLX3VWSkZ3bHhYaE9CLU9UMU12T05GOVdYbXVfb1NISW5hendT?oc=5",
+        "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut - NPR",
+        "summary": "The Federal Reserve raises key interest rate despite pressure from Trump to cut &nbsp;&nbsp; NPR",
+        "publishedAt": "Wed, 09 Dec 2026 19:05:41 GMT",
+        "source": "NPR",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVHdtY1VlS3pmR241UHdzWFh5QU15Z2N1LW5aY2lJZEU5Z3MyQl85UnBSVFhMSkZXcURERDJXN3JHczNfY1ZjWW9ORnlxaXAzR2Jlb3BBbUpBaWlqbDI5TGlpU2hPVndzU2dmSjIwTlhyMnF4aElfUHVKTlFCZzFWbFZiSXVqbGUtRzJtSy1JQTQ2Q2ph?oc=5",
         "score": 0
       },
       {
-        "title": "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision - PBS",
-        "summary": "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision &nbsp;&nbsp; PBS",
-        "publishedAt": "Tue, 08 Dec 2026 20:47:32 GMT",
+        "title": "Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting - PBS",
+        "summary": "Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting &nbsp;&nbsp; PBS",
+        "publishedAt": "Wed, 09 Dec 2026 13:57:09 GMT",
         "source": "PBS",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObWVXc3J1eTZPWFp3NlNBbFRVS1dRZkJOUy1RUkw1dlpMU3paWDNwcW53WGNwX29TN29QR2lFaF9adDUtU3A3bEp3MGl6bTc2LU1YWXR4MmY4U0VJT3RnRlBBOWp3MFNaOWdpU1luTlBHR1lLQ0owcmNIMGFVM0M0THNwbmxUMURfYlpYNDI1SC02Vm1PSVhsRmI4OHNEanFFakNWXy1kNm9nY0MzdGlYTGlIR25mWld4R0h0dEFCOTDSAcYBQVVfeXFMTTREZThJS0JBd3hRVElpOGVoVEctTGc5VFoteGxxdmYzaHVVTzF0WHFxVFEtdGh1eTVYeHZuQkxfaU1wLUJnc1N2Rzk4czJpWlcyemJKTi1qSzY2cnljcjgxdHdwUFJNeTZKNlBpMDBJMFdMV1N2VzYxZmkxNzhJNDBqQUhfZ21rRERjRWtIYVdrcDQ4cEVRdnJ5dTM5aGNHdGtOeXYyQ3ZlZnlDLWZKb3poNnQ3OTNQQUoxZTlTVDVRVFNmNXNn?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd0RuSmVRTW9xUE9iSFhhRV84Wkh3ZEx3WFAwZmZJUlZmb3FaajhzLWVYVTJlaWRCbjNKVkNxQVR1VmRIZUpIUUVlRS16VGdwSlZCeWJad1JXbDdLQ2Jsa2p2SGF2a1dXLXNYdlMteGFYN3VFTjBJeUtic0x0b1NHTVhJWlUxVXJDeEFvWHRCRkpwR3NmRkIyMUpLTDQzbkl5bFBLQ0k3TUFvTThuc0E5bExjX0VFOWh2Mmc?oc=5",
         "score": 0
       },
       {
-        "title": "Federal Reserve Capital Rules Will Harm Economic Growth, Community Banks, Small Businesses, and Main Street Americans - Better Markets",
-        "summary": "Federal Reserve Capital Rules Will Harm Economic Growth, Community Banks, Small Businesses, and Main Street Americans &nbsp;&nbsp; Better Markets",
-        "publishedAt": "Tue, 08 Dec 2026 17:16:09 GMT",
-        "source": "Better Markets",
-        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTTlXbEJ5OHZNMV8xTmtPVWtzMUFWZV9nUU1jc1RFSENXdlVMeEYxVDA1VXZKRXJiZXNReWpCRm9ueUJhdDdsaWpQM2xzNFR0bEpCQmdYeWl2SnZDTmhCbVl6MVp2U1pTLWdaVjlISzFHLVA4V1N6dmdCV0VFams5YWN1TUR1bWxIaUZJNzM0cjZlcEdMSl9BQ0J6eFpUSk8tcV9xUGFXNEFVM3IwakczdTRLZENlZGVsemZpb0NPQk9hUVZ3bDRUcHVMQkpGeVRudGdzSUJOcjNFS0JVYTNSY3lnYnk?oc=5",
-        "score": 0
-      },
-      {
-        "title": "The Fed is expected to raise interest rates on Wednesday. How many more hikes could follow in 2027? - CBS News",
-        "summary": "The Fed is expected to raise interest rates on Wednesday. How many more hikes could follow in 2027? &nbsp;&nbsp; CBS News",
-        "publishedAt": "Tue, 08 Dec 2026 16:47:26 GMT",
-        "source": "CBS News",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TMzlhNmo2dGZmWEtkd3RYQjA2aWdSTjVpNi1TN2JjOGNSSFJWWnVNOTVlUDN6MXlROUViV2xpSGo5V3lPZUdWckRMNE1TQVRFVlY2Y3F3OE5wVEpMSnpHMk9SRUpuS0tvTGVaWlgzalBEMTd2TUFvS1J0SjhCdw?oc=5",
+        "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high - Reuters",
+        "summary": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high &nbsp;&nbsp; Reuters",
+        "publishedAt": "Thu, 10 Dec 2026 05:19:07 GMT",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
         "score": 0
       }
     ]
