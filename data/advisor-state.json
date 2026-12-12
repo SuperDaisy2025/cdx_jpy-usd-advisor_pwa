@@ -1,5 +1,5 @@
 {
-  "generatedAtJst": "2026-12-11 21:00",
+  "generatedAtJst": "2026-12-12 21:18",
   "startingCapitalJpy": 1000000,
   "policy": {
     "basePair": "USD/JPY",
@@ -18,7 +18,7 @@
     "reasons": [
       "直近のUSD/JPYは157.690で、1つ前の観測値からの勢いを0.00として評価しました。",
       "IMMの円ポジションは-84,200で、前週比の変化を0.09として売買比率に反映しました。",
-      "ニュース取得は失敗したため、前回の要約を使っています。",
+      "ニュースは中立寄りです。",
       "レバレッジなし、最大移動比率50%のルールにより、今回の推奨比率は2%です。"
     ]
   },
@@ -113,23 +113,31 @@
   },
   "news": {
     "provider": "Google News RSS",
-    "summary": "ニュース取得は失敗したため、前回の要約を使っています。",
+    "summary": "ニュースは中立寄りです。",
     "score": 0,
     "items": [
       {
-        "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
-        "summary": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts &nbsp;&nbsp; CNBC",
-        "publishedAt": "Wed, 09 Dec 2026 02:55:00 GMT",
-        "source": "CNBC",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BRUstVHctSk5KTGNkMEpFSGZ4c05kSm5KQUNXSU5Fc3B3X3RyNWRkbDZ0N1g0bWZ2NVdmY19DYjNHa0xROWs2eVlZUVA3Z3hadm1PMTRzRHhXQnJPSkN2NHpBRmtRQl90Q2NDSlNVY1FFMjJOZkd1MXpVYUZoM03SAYQBQVVfeXFMTVhDMy1Uck9JQmpjdmhWUXVINGo5d3ZrbFdPQWE3UHAyaXlTcEc2bTRKanlHNWgzemQwQWZtblFGWXhtSmF0emNqcHpzd042d1dlUE5GOVdSS1pzdDRRdUMwRm1Pall5QlNEQ0JQUjdIbnNkMGF6MjQ0cTNRdWxsNVpxX0VG?oc=5",
-        "score": -0.18
+        "title": "Monetary Policy - Federal Reserve (.gov)",
+        "summary": "Monetary Policy &nbsp;&nbsp; Federal Reserve (.gov)",
+        "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT",
+        "source": "Federal Reserve (.gov)",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92VDNIRjQ1Wk9RMzBEV3dQS1FTcnh4X0dtTXhXaEZTTGc5S01NY0lWX0hIaFNyNTAyeVpqdnNVYVZ2Tnl5MFRvdURiWlFaOEVEcFhtTlBYbjJaV3o3S3c?oc=5",
+        "score": 0
       },
       {
-        "title": "US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera",
-        "summary": "US Federal Reserve raises interest rates in final meeting of the year &nbsp;&nbsp; Al Jazeera",
-        "publishedAt": "Thu, 10 Dec 2026 00:53:05 GMT",
-        "source": "Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNFpzM1FSZW9pRkdTZFYyVHVOMklHdGM1bkJIZ1pSWlRULWtSdTJhWmtUWmgyMDZ0MmRIcXd5V20wRzVfWWdRbjFoYkZVZnN6bW1JcFZxUlc4dFVKVjAwV1M0eHNTQmpMMmNKTHhjZ0ZiVC03ODFsZEZIRDV0aXlJNkppM2QxTFJwSFoyWTJhbHh0Z2cwS1ZpUEtlZ1p1c01FM2dGb1NZY0VQU0NxS192WVVpd9IBuAFBVV95cUxPSmF5TWpfTEczR3hBaFAyZmdDc0hkQjB0bHJsa19jYkJmbGc2ajNRS1BKbmJLV2R6OUtjampCZlIzTjJzckRjQzBYSzBmbjR3N1dNU3BZc2t0eWtCelBrZ2RjN1lrZ3NXT3lreHRaVF9nNEczcEpYWm1HSnZxLUhoMmtrTHp2aUlfWWJ0MUowSXFTYS1pbGVUVGlqYzd0a3Eya29zYTJFc2ZLSVlXWXUwdmkya0N4R3d5?oc=5",
+        "title": "NY Fed to restart reserve management purchases - Reuters",
+        "summary": "NY Fed to restart reserve management purchases &nbsp;&nbsp; Reuters",
+        "publishedAt": "Fri, 11 Dec 2026 20:51:40 GMT",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWXJiZktSSi1MRHRzMTZEc0JlQzdwelpMN2VHM0tMc3F4UG91YnlRZFlrMUFEMlVKb1I4aUdVSW9zN0dLWGZHUTZ4cmNKdnVtaXh0QVk2M2xzT2VVNDVTeUU0VjhLV3M0ZEZHZ3dzdkJXLVZNNHJidlNnMjg1Wkw0WlM3QXhEcDQwNnlnZzctN25NUQ?oc=5",
+        "score": 0
+      },
+      {
+        "title": "Fed vote on bank rules points to a partisan divide - Axios",
+        "summary": "Fed vote on bank rules points to a partisan divide &nbsp;&nbsp; Axios",
+        "publishedAt": "Fri, 11 Dec 2026 21:57:14 GMT",
+        "source": "Axios",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LalE0T0FyeWxWYi0tZWVhQjc4VFVjTzZGWlBuTzEzQ1JJcWtucXJoWmtMZEVCdVI5T3ZWQi1HdG9ldURLcXRyUndFbTdlZlZPQnhRN1ZseWFLeXpaenh4cFZUdGY0alFkcVJ2ZGdsWQ?oc=5",
         "score": 0
       },
       {
@@ -141,19 +149,11 @@
         "score": 0
       },
       {
-        "title": "Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting - PBS",
-        "summary": "Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting &nbsp;&nbsp; PBS",
-        "publishedAt": "Wed, 09 Dec 2026 13:57:09 GMT",
-        "source": "PBS",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd0RuSmVRTW9xUE9iSFhhRV84Wkh3ZEx3WFAwZmZJUlZmb3FaajhzLWVYVTJlaWRCbjNKVkNxQVR1VmRIZUpIUUVlRS16VGdwSlZCeWJad1JXbDdLQ2Jsa2p2SGF2a1dXLXNYdlMteGFYN3VFTjBJeUtic0x0b1NHTVhJWlUxVXJDeEFvWHRCRkpwR3NmRkIyMUpLTDQzbkl5bFBLQ0k3TUFvTThuc0E5bExjX0VFOWh2Mmc?oc=5",
-        "score": 0
-      },
-      {
-        "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high - Reuters",
-        "summary": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high &nbsp;&nbsp; Reuters",
-        "publishedAt": "Thu, 10 Dec 2026 05:19:07 GMT",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+        "title": "US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera",
+        "summary": "US Federal Reserve raises interest rates in final meeting of the year &nbsp;&nbsp; Al Jazeera",
+        "publishedAt": "Wed, 09 Dec 2026 19:08:51 GMT",
+        "source": "Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNFpzM1FSZW9pRkdTZFYyVHVOMklHdGM1bkJIZ1pSWlRULWtSdTJhWmtUWmgyMDZ0MmRIcXd5V20wRzVfWWdRbjFoYkZVZnN6bW1JcFZxUlc4dFVKVjAwV1M0eHNTQmpMMmNKTHhjZ0ZiVC03ODFsZEZIRDV0aXlJNkppM2QxTFJwSFoyWTJhbHh0Z2cwS1ZpUEtlZ1p1c01FM2dGb1NZY0VQU0NxS192WVVpd9IBuAFBVV95cUxPSmF5TWpfTEczR3hBaFAyZmdDc0hkQjB0bHJsa19jYkJmbGc2ajNRS1BKbmJLV2R6OUtjampCZlIzTjJzckRjQzBYSzBmbjR3N1dNU3BZc2t0eWtCelBrZ2RjN1lrZ3NXT3lreHRaVF9nNEczcEpYWm1HSnZxLUhoMmtrTHp2aUlfWWJ0MUowSXFTYS1pbGVUVGlqYzd0a3Eya29zYTJFc2ZLSVlXWXUwdmkya0N4R3d5?oc=5",
         "score": 0
       }
     ]
