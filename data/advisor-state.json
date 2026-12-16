@@ -1,5 +1,5 @@
 {
-  "generatedAtJst": "2026-12-16 01:44",
+  "generatedAtJst": "2026-12-16 19:10",
   "startingCapitalJpy": 1000000,
   "policy": {
     "basePair": "USD/JPY",
@@ -12,20 +12,20 @@
   "forecast": {
     "direction": "neutral",
     "directionLabel": "中立",
-    "confidence": 0.51,
+    "confidence": 0.52,
     "summary": "中立を基本シナリオにします。トレンド、IMM、ニュースが拮抗しているため、最大50%の制約内でも動かす量は抑えています。",
-    "score": 0.032,
+    "score": 0.053,
     "reasons": [
       "直近のUSD/JPYは157.690で、1つ前の観測値からの勢いを0.00として評価しました。",
       "IMMの円ポジションは-84,200で、前週比の変化を0.09として売買比率に反映しました。",
       "ニュースは中立寄りです。",
-      "レバレッジなし、最大移動比率50%のルールにより、今回の推奨比率は2%です。"
+      "レバレッジなし、最大移動比率50%のルールにより、今回の推奨比率は3%です。"
     ]
   },
   "recommendation": {
     "action": "HOLD",
-    "allocationRatio": 0.02,
-    "moveAmountJpy": 20000,
+    "allocationRatio": 0.03,
+    "moveAmountJpy": 30000,
     "cashJpyAfterTrade": 1000000,
     "usdAfterTrade": 0
   },
@@ -88,8 +88,8 @@
     {
       "timeJst": "2026-06-28 08:00",
       "action": "様子見",
-      "ratio": 0.02,
-      "amountJpy": 20000,
+      "ratio": 0.03,
+      "amountJpy": 30000,
       "usdJpy": 157.69,
       "totalJpy": 1000000
     }
@@ -114,8 +114,32 @@
   "news": {
     "provider": "Google News RSS",
     "summary": "ニュースは中立寄りです。",
-    "score": 0,
+    "score": 0.108,
     "items": [
+      {
+        "title": "De Novo Banks Adapt to Changing Conditions - Atlanta Federal Reserve Bank",
+        "summary": "De Novo Banks Adapt to Changing Conditions &nbsp;&nbsp; Atlanta Federal Reserve Bank",
+        "publishedAt": "Tue, 15 Dec 2026 17:05:05 GMT",
+        "source": "Atlanta Federal Reserve Bank",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOVRRcUlrczBlUk5HZFBoQ3Z5ODJYM0toa0lfbk1CYXRENS16U2VyQ25EYzBQWW10cG1wZ3NNLWQxWmE0S3lmQzNQT0p4MW4xU2FDYmtZSGtCSlRTRVRqYXA2eVdWTDlrY29HTGVrWWxkQ0RBR0ZTSVhwa1lvNjIzSnVPX1l0WndmUWNWSEQ4MXJEdkVHLU1hX0dvQzRLUHc5b1FfcQ?oc=5",
+        "score": 0
+      },
+      {
+        "title": "Dollar edges higher as traders await slew of key central bank decisions - CNBC",
+        "summary": "Dollar edges higher as traders await slew of key central bank decisions &nbsp;&nbsp; CNBC",
+        "publishedAt": "Mon, 14 Dec 2026 05:07:22 GMT",
+        "source": "CNBC",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaUpiZTFudEVLNkVHUldJR3NiSEFJQTYxcVBsYkl3S1V6cFpFLXlFTWRXbVNQbkx3dW5qVlNvWGprS0k2VngxWnZJb3JOUUtCdEZNY1dNT2lhNmJWclJmeGpGbVBUMUJIdERnVkxwcXpDNkRjd3paWEpBS3pYSzZxV2Vn0gGHAUFVX3lxTFBpZVRfLURVcktxR2dsMEJBMlJfYTZaSURxX0N0eVhWdWNWYk1kdXgyQnpweTZQV1AyeHlqcGJLTUZOaUtsLXF6SkdPRHhJVlBNZXhFOE5MZ2RJaVJyTVZuUDFyVjRVX3JqNGxsZ1RyeVdKMjhHaE5PT3dfcFprdHVUUEwzZmhHYw?oc=5",
+        "score": 0
+      },
+      {
+        "title": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks - Reuters",
+        "summary": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks &nbsp;&nbsp; Reuters",
+        "publishedAt": "Wed, 16 Dec 2026 04:54:28 GMT",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeURPNUxiNVk5YlRyY3BjWFc1eXdCektHcERlOXZpUnhxa3piWm00VFRjcHZEd09JRXNUdkhNdUdtWXlQTk5VZWtZUmt2WlFrS2hKY3dVMTR0XzB0OVc5ZnRJaU1na2twSnVWZGg1VXNSN2RwclotQldmWEhkLWUwZUFhLUNZeGV3SHZxRm5qbDdwNy12YXhUX2d2Sy1wd2ZwSmw3eG1NMkFSOExNYlA1a1RXajZUaVlmZ3lZ?oc=5",
+        "score": 0.18
+      },
       {
         "title": "Introductory remarks by Vice Chair for Supervision Bowman at the Financial Stability Board virtual outreach event on the consultation report for regulatory and supervisory modernisation - Federal Reserve (.gov)",
         "summary": "Introductory remarks by Vice Chair for Supervision Bowman at the Financial Stability Board virtual outreach event on the consultation report for regulatory and supervisory modernisation &nbsp;&nbsp; Federal Reserve (.gov)",
@@ -125,36 +149,12 @@
         "score": 0
       },
       {
-        "title": "Dollar at one-year high; pressure ahead from central bank rate moves - CNBC",
-        "summary": "Dollar at one-year high; pressure ahead from central bank rate moves &nbsp;&nbsp; CNBC",
-        "publishedAt": "Tue, 15 Dec 2026 01:41:00 GMT",
-        "source": "CNBC",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQUFYTVZMclg3aHc3SGlsckttbmpTNGRTc0VRQVVIeXJ5M1FZRlgwY3JPcjhCX092Y0V1NmNJelp2VUp2NzlVTGgxVmJrT2F4QzR2VVR1Mnl5NlNUWDFzNHUxOG9kenVnX2dvV3ZXbV9tQjNKZndNaVZrMmFMSFBoUVREalJsdVFuT0HSAY8BQVVfeXFMTWVsYlZ5Q25XbWpRdGFrOWZBc1oyRDlWa08yUDdxV01vQllkOWVZay1Cb3NtWlZHd19wNUNqVFNHY3E4WnFaVDVnVVI0cHNwQ04tS08yR1FmUVV2OGdLLXhmU3UyNU5RQWFUSkt2SDhjNHp2eTdzNFktbDlEbUdJZThaV2lTSVZhQWZYbm55b2M?oc=5",
-        "score": 0
-      },
-      {
-        "title": "Fed raises interest rates for second time in 2026, signals two more in 2027 - U.S. Bank",
-        "summary": "Fed raises interest rates for second time in 2026, signals two more in 2027 &nbsp;&nbsp; U.S. Bank",
-        "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT",
-        "source": "U.S. Bank",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRHE2X3NqMTh3SDJDcXAyMlBMcE96b2xIc3BBSTJvNXA1WFZuSHlpanRkMnlJdjNYZUdONHVqT3g5VXZONm02UGRzTjVLSU11bldvdHktMjVOVHBrdnYya3RCS0c1TFp1Zl9lX1dDQUhaTTVMM2wzeFlvNGFYNktiVEl2dk50aWhUU3diQUFYaVh1OXpQRnZPdDN5LTdycndSRDVOdw?oc=5",
-        "score": 0
-      },
-      {
-        "title": "Dollar edges higher as traders await spate of key central bank decisions - Reuters",
-        "summary": "Dollar edges higher as traders await spate of key central bank decisions &nbsp;&nbsp; Reuters",
-        "publishedAt": "Mon, 14 Dec 2026 01:27:00 GMT",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM1ZuUGYwSEtEc3d3RUtreXp1YmpsSEZWYzUxT0p2azQ2Sm5PVWdZR3pPUmlOR3ZZMVJORGF4N3BfZXBQTWVrRmo3Zk1xeEVYQTF1WTlzTTA5WXFSYzdpLU9xUnJLTXVSUWlaUF9ObHZwVlZndm9LTDlXTmFrTlVuS1o0X3dscGZ1OEk5c1NPRHVuT29qN1ZFT1dUNkx2VkVaT1ZEOTd4SGdEdlE?oc=5",
-        "score": 0
-      },
-      {
-        "title": "Federal Reserve independence triumphs over Donald Trump - Financial Times",
-        "summary": "Federal Reserve independence triumphs over Donald Trump &nbsp;&nbsp; Financial Times",
-        "publishedAt": "Tue, 15 Dec 2026 12:30:08 GMT",
-        "source": "Financial Times",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUC1oVE9XaE9YRUJnNjV6dlJYc2FEeWV2bmNYNWE1ZWhGeHhsZmlubEYzaDBWMEpING82Z3VUS1gwZmt0OWFOdnBvODEtMlotMU8tRHpRWXJNdE91VERXYUFiaHQtWElhNnpDRnJkb2FQRzRXalNjU1hXUWFPUGplamlQMUk?oc=5",
-        "score": 0
+        "title": "Why Central Bank Divergence Keeps the Yen Weak Despite BoJ Rate Hikes - StoneX",
+        "summary": "Why Central Bank Divergence Keeps the Yen Weak Despite BoJ Rate Hikes &nbsp;&nbsp; StoneX",
+        "publishedAt": "Mon, 14 Dec 2026 11:58:59 GMT",
+        "source": "StoneX",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUTRRU1p5a1VJbGk4RHM5R3NnejQ1eGpfdG9XYTFmU2M5M1Q5NzdONHlxRmFIODM4VENwUzNHNVVJM1g4aDh6d3BxOWoxR0FhNXBNNlozODc5OG51dTFiU1JzWmNnWjd3R1ZZYzlKcFdqdFYxdDdZSWk5dlVpeVRHWTNSZzA4dUZtUGJvNE4zdEV6aUNYdnh4U0gzUVhiemEyYUU1VnNDcFI?oc=5",
+        "score": 0.36
       }
     ]
   },
