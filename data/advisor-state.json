@@ -1,5 +1,5 @@
 {
-  "generatedAtJst": "2026-12-16 19:10",
+  "generatedAtJst": "2026-12-17 12:13",
   "startingCapitalJpy": 1000000,
   "policy": {
     "basePair": "USD/JPY",
@@ -12,20 +12,20 @@
   "forecast": {
     "direction": "neutral",
     "directionLabel": "中立",
-    "confidence": 0.52,
+    "confidence": 0.51,
     "summary": "中立を基本シナリオにします。トレンド、IMM、ニュースが拮抗しているため、最大50%の制約内でも動かす量は抑えています。",
-    "score": 0.053,
+    "score": 0.032,
     "reasons": [
       "直近のUSD/JPYは157.690で、1つ前の観測値からの勢いを0.00として評価しました。",
       "IMMの円ポジションは-84,200で、前週比の変化を0.09として売買比率に反映しました。",
       "ニュースは中立寄りです。",
-      "レバレッジなし、最大移動比率50%のルールにより、今回の推奨比率は3%です。"
+      "レバレッジなし、最大移動比率50%のルールにより、今回の推奨比率は2%です。"
     ]
   },
   "recommendation": {
     "action": "HOLD",
-    "allocationRatio": 0.03,
-    "moveAmountJpy": 30000,
+    "allocationRatio": 0.02,
+    "moveAmountJpy": 20000,
     "cashJpyAfterTrade": 1000000,
     "usdAfterTrade": 0
   },
@@ -88,8 +88,8 @@
     {
       "timeJst": "2026-06-28 08:00",
       "action": "様子見",
-      "ratio": 0.03,
-      "amountJpy": 30000,
+      "ratio": 0.02,
+      "amountJpy": 20000,
       "usdJpy": 157.69,
       "totalJpy": 1000000
     }
@@ -114,47 +114,47 @@
   "news": {
     "provider": "Google News RSS",
     "summary": "ニュースは中立寄りです。",
-    "score": 0.108,
+    "score": 0,
     "items": [
       {
-        "title": "De Novo Banks Adapt to Changing Conditions - Atlanta Federal Reserve Bank",
-        "summary": "De Novo Banks Adapt to Changing Conditions &nbsp;&nbsp; Atlanta Federal Reserve Bank",
-        "publishedAt": "Tue, 15 Dec 2026 17:05:05 GMT",
+        "title": "Does Regulation Encourage Bank Lending to Private Credit? - Atlanta Federal Reserve Bank",
+        "summary": "Does Regulation Encourage Bank Lending to Private Credit? &nbsp;&nbsp; Atlanta Federal Reserve Bank",
+        "publishedAt": "Wed, 16 Dec 2026 21:59:13 GMT",
         "source": "Atlanta Federal Reserve Bank",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOVRRcUlrczBlUk5HZFBoQ3Z5ODJYM0toa0lfbk1CYXRENS16U2VyQ25EYzBQWW10cG1wZ3NNLWQxWmE0S3lmQzNQT0p4MW4xU2FDYmtZSGtCSlRTRVRqYXA2eVdWTDlrY29HTGVrWWxkQ0RBR0ZTSVhwa1lvNjIzSnVPX1l0WndmUWNWSEQ4MXJEdkVHLU1hX0dvQzRLUHc5b1FfcQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNmlRZjVZcjJKTE1KNHdTaVY2M1M0NUFEU0R2RFRBUXNkVVFVTGRUcExlZ1hfN0JWN1RjN3VjVVF3dVJpY2NqQ2NQOWgzTGFEOGxDeGhQYkJpSmFLUUUtek1LTENNa0FDbWhlQmNId2VRT3o2eTBmUGEyX05uM05aSTBDS25kTXFZU3RvdzBrcmlfMmVNdTdNQ1NDTVd6cmpNUGs5dUc1MHJ6Q2ZtNVVqVmpmN3JyejlNZmxzRkFvYm9lamtVb2hCZ1ZQWmtDUWk1TldnQXpSQXlOOFh1NWpHdEtCYw?oc=5",
         "score": 0
       },
       {
-        "title": "Dollar edges higher as traders await slew of key central bank decisions - CNBC",
-        "summary": "Dollar edges higher as traders await slew of key central bank decisions &nbsp;&nbsp; CNBC",
-        "publishedAt": "Mon, 14 Dec 2026 05:07:22 GMT",
-        "source": "CNBC",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaUpiZTFudEVLNkVHUldJR3NiSEFJQTYxcVBsYkl3S1V6cFpFLXlFTWRXbVNQbkx3dW5qVlNvWGprS0k2VngxWnZJb3JOUUtCdEZNY1dNT2lhNmJWclJmeGpGbVBUMUJIdERnVkxwcXpDNkRjd3paWEpBS3pYSzZxV2Vn0gGHAUFVX3lxTFBpZVRfLURVcktxR2dsMEJBMlJfYTZaSURxX0N0eVhWdWNWYk1kdXgyQnpweTZQV1AyeHlqcGJLTUZOaUtsLXF6SkdPRHhJVlBNZXhFOE5MZ2RJaVJyTVZuUDFyVjRVX3JqNGxsZ1RyeVdKMjhHaE5PT3dfcFprdHVUUEwzZmhHYw?oc=5",
+        "title": "Steady Growth in Farm Debt at Agricultural Banks - Kansas City Fed",
+        "summary": "Steady Growth in Farm Debt at Agricultural Banks &nbsp;&nbsp; Kansas City Fed",
+        "publishedAt": "Wed, 16 Dec 2026 19:44:12 GMT",
+        "source": "Kansas City Fed",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUzk0ME9jZ3JTV1ZPdHdKUlpWNDM4ekR0Q0h5MVduU0RpUzZTLWNJZVdtc1hSVVlYSjhVaVNiSnA4YVZCc28yRlpRQjZDelNqbnk4RzlKZzZRenVIT29uQndFZm9EcTQwaUlCR0hpQW1sNUkzS3NXcFRMTW83alVremd2dkVUczYtYW5KcUhsMmJ1QVBlWEtFQ200R1pQZ3I5dW1iWVA1Ym4xc3hEQ1RzcWlYNFNzRGtjMlFuY0NfN0YyVTdvVkR5YUoyS2pBM0Y2bE5mVS1B?oc=5",
         "score": 0
       },
       {
-        "title": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks - Reuters",
-        "summary": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks &nbsp;&nbsp; Reuters",
-        "publishedAt": "Wed, 16 Dec 2026 04:54:28 GMT",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeURPNUxiNVk5YlRyY3BjWFc1eXdCektHcERlOXZpUnhxa3piWm00VFRjcHZEd09JRXNUdkhNdUdtWXlQTk5VZWtZUmt2WlFrS2hKY3dVMTR0XzB0OVc5ZnRJaU1na2twSnVWZGg1VXNSN2RwclotQldmWEhkLWUwZUFhLUNZeGV3SHZxRm5qbDdwNy12YXhUX2d2Sy1wd2ZwSmw3eG1NMkFSOExNYlA1a1RXajZUaVlmZ3lZ?oc=5",
-        "score": 0.18
+        "title": "Oil and gas activity growth eases as costs rise, delivery times lengthen - Federal Reserve Bank of Dallas",
+        "summary": "Oil and gas activity growth eases as costs rise, delivery times lengthen &nbsp;&nbsp; Federal Reserve Bank of Dallas",
+        "publishedAt": "Wed, 16 Dec 2026 20:18:47 GMT",
+        "source": "Federal Reserve Bank of Dallas",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zVndMVEczZEFrLXhGVWJiYTlqdGRwMFZRMFZsNmVQN3hUaGpTaWl5TVM1NU84TWQxai1CMjgzbEY2SEhHTGlYZFh2RDNJdjllUjVQdUdHTGlienhMYUdRTzZpWm9NRTA?oc=5",
+        "score": 0
       },
       {
-        "title": "Introductory remarks by Vice Chair for Supervision Bowman at the Financial Stability Board virtual outreach event on the consultation report for regulatory and supervisory modernisation - Federal Reserve (.gov)",
-        "summary": "Introductory remarks by Vice Chair for Supervision Bowman at the Financial Stability Board virtual outreach event on the consultation report for regulatory and supervisory modernisation &nbsp;&nbsp; Federal Reserve (.gov)",
-        "publishedAt": "Tue, 15 Dec 2026 12:00:55 GMT",
+        "title": "Speech by Vice Chair for Supervision Bowman on modernizing banking supervision: a shared agenda for the Americas - Federal Reserve (.gov)",
+        "summary": "Speech by Vice Chair for Supervision Bowman on modernizing banking supervision: a shared agenda for the Americas &nbsp;&nbsp; Federal Reserve (.gov)",
+        "publishedAt": "Wed, 25 Nov 2026 08:00:00 GMT",
         "source": "Federal Reserve (.gov)",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wMWdOQllCa0xRd25tVGJpUDgxTXdfcjhOQWhGMzNyME05MWdIcXE2bUVIX1JZUHJmT041TzBJU2t5T3dYclU0RmtPYXpTQlRTc2VxY1NUbXl1aDhRQjBzd0JaSVAzNWRDNXZVamJaMzYzMjFxamln?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03Mkd3YWZlb04wQkQ1M1hFUDU1a1VvUHAxOHhSTlo3Z05rbEtfUFBITHRwZkN0MnJUT1dkOHJtZmN1bThIc2pueWZtUFA3eENOdV9SdEtaSGNyaHhlczRjd0ViY1M5MWVSdkg3V1ZJOERiWVN6dEhB?oc=5",
         "score": 0
       },
       {
-        "title": "Why Central Bank Divergence Keeps the Yen Weak Despite BoJ Rate Hikes - StoneX",
-        "summary": "Why Central Bank Divergence Keeps the Yen Weak Despite BoJ Rate Hikes &nbsp;&nbsp; StoneX",
-        "publishedAt": "Mon, 14 Dec 2026 11:58:59 GMT",
-        "source": "StoneX",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUTRRU1p5a1VJbGk4RHM5R3NnejQ1eGpfdG9XYTFmU2M5M1Q5NzdONHlxRmFIODM4VENwUzNHNVVJM1g4aDh6d3BxOWoxR0FhNXBNNlozODc5OG51dTFiU1JzWmNnWjd3R1ZZYzlKcFdqdFYxdDdZSWk5dlVpeVRHWTNSZzA4dUZtUGJvNE4zdEV6aUNYdnh4U0gzUVhiemEyYUU1VnNDcFI?oc=5",
-        "score": 0.36
+        "title": "Fed's Bowman closely watching inflation for clues on next interest rate move - Reuters",
+        "summary": "Fed's Bowman closely watching inflation for clues on next interest rate move &nbsp;&nbsp; Reuters",
+        "publishedAt": "Wed, 16 Dec 2026 16:06:43 GMT",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc3BLRV9PT2NXMXNkQW5hNEJiYmVjQzQ0bHhLU20yNHVfaFBXSzAwOTQ0bXZmM3RqSi1VNGN1RU5EeUhrOGs4STMzRUNMTnVzN1FZcXJuTnNhOWZueEZBeDJrV2ctMGo1UGhiM2x3R1dLdnRZTHphd0l3SDVBLTRGYlFGTGpVYVRxdmJDMWszR04zMEljWUdUTE9DV09kMlFfaUJnZzB2cVFmZjZXNjRRTA?oc=5",
+        "score": 0
       }
     ]
   },
