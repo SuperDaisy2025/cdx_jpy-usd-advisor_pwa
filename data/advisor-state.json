@@ -1,5 +1,5 @@
 {
-  "generatedAtJst": "2026-12-18 11:15",
+  "generatedAtJst": "2026-12-19 11:05",
   "startingCapitalJpy": 1000000,
   "policy": {
     "basePair": "USD/JPY",
@@ -14,18 +14,18 @@
     "directionLabel": "中立",
     "confidence": 0.51,
     "summary": "中立を基本シナリオにします。トレンド、IMM、ニュースが拮抗しているため、最大50%の制約内でも動かす量は抑えています。",
-    "score": 0.032,
+    "score": 0.024,
     "reasons": [
       "直近のUSD/JPYは157.690で、1つ前の観測値からの勢いを0.00として評価しました。",
       "IMMの円ポジションは-84,200で、前週比の変化を0.09として売買比率に反映しました。",
       "ニュースは中立寄りです。",
-      "レバレッジなし、最大移動比率50%のルールにより、今回の推奨比率は2%です。"
+      "レバレッジなし、最大移動比率50%のルールにより、今回の推奨比率は1%です。"
     ]
   },
   "recommendation": {
     "action": "HOLD",
-    "allocationRatio": 0.02,
-    "moveAmountJpy": 20000,
+    "allocationRatio": 0.01,
+    "moveAmountJpy": 10000,
     "cashJpyAfterTrade": 1000000,
     "usdAfterTrade": 0
   },
@@ -88,8 +88,8 @@
     {
       "timeJst": "2026-06-28 08:00",
       "action": "様子見",
-      "ratio": 0.02,
-      "amountJpy": 20000,
+      "ratio": 0.01,
+      "amountJpy": 10000,
       "usdJpy": 157.69,
       "totalJpy": 1000000
     }
@@ -114,46 +114,46 @@
   "news": {
     "provider": "Google News RSS",
     "summary": "ニュースは中立寄りです。",
-    "score": 0,
+    "score": -0.036,
     "items": [
       {
-        "title": "Bank of Japan to raise rates to 31-year high, signal more hikes - Reuters",
-        "summary": "Bank of Japan to raise rates to 31-year high, signal more hikes &nbsp;&nbsp; Reuters",
-        "publishedAt": "Fri, 18 Dec 2026 00:22:44 GMT",
+        "title": "The Federal Reserve Act of 1913: A milestone in building the world’s best financial system - George W. Bush Presidential Center",
+        "summary": "The Federal Reserve Act of 1913: A milestone in building the world’s best financial system &nbsp;&nbsp; George W. Bush Presidential Center",
+        "publishedAt": "Fri, 18 Dec 2026 20:12:34 GMT",
+        "source": "George W. Bush Presidential Center",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNa3FhREg5amNlTmx6SkdVcmU5MTRhNTVYdlVtVklZbEdPcnlUMy1xd1A0TGc5Y21CdTlId01ra2xnUmxTc1NHZ3dCeWR1WjJkZlB4Q0hWRUNhanBPZXBVOEl0RHY3MWVwWUVFUnduUUJ3WDlIdkJGZVIyVlNRQWlWSEVIcFA1VlM4a2NhM3FZRG9IR2dVVGpuZTYzZURiLXlLaExsTEVVc3UyRmpUbU5GR1pnNWVEdUczcU80SGZ5d2JYUkdoWTg4?oc=5",
+        "score": 0
+      },
+      {
+        "title": "Libya faces import-financing squeeze after US suspends central bank transfers - Reuters",
+        "summary": "Libya faces import-financing squeeze after US suspends central bank transfers &nbsp;&nbsp; Reuters",
+        "publishedAt": "Fri, 18 Dec 2026 15:06:36 GMT",
         "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcUZ2RDNfcXZPbkpRem55UzRlSEpneTh0T3JTem02dnRpcXJRMmllY2FlZGc4RG9yeWhzenFocERYdUc5X1h0ZnhaU0hsay1lUFV0UHcxYnhLWFdWMWZBUWd2ZjNTQ09vcXRITVVVYm9pWGMzZW5kNDQzZXpYcmpzM3Q5RlhJTS1FU2NhVU5uTmFmQjFDVjBTWW0yMk5fUzQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQjg5Z3dGWW5rVFhRRFB2SUtWU2dSb2tiNllWNms0bTZHbGVlYjQzXy1YWm5UUE0tT3A5UDJiNkEtMDlOclJZYUtxQUtWdzNpWHZaRWpWRmM1TUVFbm1hSjNSOVB5YmQ5ak0zVElBQXFzcGpKYlBfMWdXc0o4bzVFVldVWW1BRjNyRFpwdHRIYlEzTW9ZY2VSSjd0elV5b200STU1bzN6UURGaDJJTEdVaDdMMWdrc3pIbnJFcWhndEtuTGpQ?oc=5",
         "score": 0
       },
       {
-        "title": "The Money Supply and Its Evolving Role in Viewing Inflation - Federal Reserve Bank of Atlanta",
-        "summary": "The Money Supply and Its Evolving Role in Viewing Inflation &nbsp;&nbsp; Federal Reserve Bank of Atlanta",
-        "publishedAt": "Thu, 17 Dec 2026 17:10:05 GMT",
-        "source": "Federal Reserve Bank of Atlanta",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQU1J5RFZvdEY2V2hXY1B6ZHdPME1qeVZzcDdidHRSQ290ZExoUW8ybWgtV2lJc3AtQWducGpDVHpFZFEyTmI0QkxXTnQ4aExPVldyemViOWN0WXcyTm9SODVUZVVjeVRpc0RIWGx4UHlZMlR0Y3ZMY0F0RFlJYWlOV3czRk1LbG5Ic3UwbVF6V1hxSWloTzJuSGUxclhBdnhzenlHSzFXTTlzSHdhWWF0czRfWVlDS3EyckxVdw?oc=5",
+        "title": "Behind the Yen Intervention Threat Sits a Fed and BOJ Policy Split - www.stonex.com",
+        "summary": "Behind the Yen Intervention Threat Sits a Fed and BOJ Policy Split &nbsp;&nbsp; www.stonex.com",
+        "publishedAt": "Fri, 18 Dec 2026 10:53:00 GMT",
+        "source": "www.stonex.com",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT3QxaGVmZWdFNkUtZXp1eDN1MDU0bXJ1Z1l3dEp2THctMVA0UThOdzdLUzY1SF9MUXlBVGk3NEJtOW5waW5pWDV4RnYtOVRwS1JJTEdHTGttT19ld3Y4dVpYa2t0QV9FOVEyWkE2MUxlNTRNNzlET0trUmFvM3V4SW54OGlQQmhNZ3loTjU1SmxnT0xIQnhsU3Y1R2pvSlUzbVlubHBheHo?oc=5",
+        "score": -0.18
+      },
+      {
+        "title": "The Federal Reserve Moves To Restore Regulatory Tailoring - The American Action Forum",
+        "summary": "The Federal Reserve Moves To Restore Regulatory Tailoring &nbsp;&nbsp; The American Action Forum",
+        "publishedAt": "Fri, 18 Dec 2026 19:11:53 GMT",
+        "source": "The American Action Forum",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUFpWZldxTThyU0ZNdTRiWkVsb2ZxaV9DTlZQZWdnLURzR2ZWN0ZhZ2o5VU0wVDF6RzdjcklkZUtsSFNhSTFkWktxTzlNN3BGSzRfZVlxMDFhNXlxZEMzNGlTNWJad1Y1SlFud2tpVkpEamVMWVRlbFhrTTJuVnpRUGFoMXdlWF9QRldydGFHYnNxNTZSU294Q2hVYktUSDA4TE9xQw?oc=5",
         "score": 0
       },
       {
-        "title": "Tenth District Manufacturing Activity Continued to Increase in December - Kansas City Fed",
-        "summary": "Tenth District Manufacturing Activity Continued to Increase in December &nbsp;&nbsp; Kansas City Fed",
-        "publishedAt": "Thu, 17 Dec 2026 19:43:09 GMT",
-        "source": "Kansas City Fed",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONVdnSl9MVDVXMGV4QzNfa0VGM3hGQUxlSUVRSUliQU15cC1uU3dnMEtTb0NXWlY0THVKZjBpdnNQUFE0QlNadUVyMTM4UE1FY2JUSDNYWDZqQV9Xc2htQnVMVnNTUm45Z0JmcU1leGRSNl9RT3htQTZhX21PU1VjczRFLWgyb08tSjVJbWVpWnBpdC1jS1pmR1RrNHExRG1OZEZhWDU3QlFYZmVtek5SdmhraEJOOHo5cE84dDBTNHVRZw?oc=5",
-        "score": 0
-      },
-      {
-        "title": "CRA evaluations show institutions are banking on Native communities - Federal Reserve Bank of Minneapolis",
-        "summary": "CRA evaluations show institutions are banking on Native communities &nbsp;&nbsp; Federal Reserve Bank of Minneapolis",
-        "publishedAt": "Thu, 17 Dec 2026 08:25:38 GMT",
-        "source": "Federal Reserve Bank of Minneapolis",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcjlIYkZJRm40SGF6bVhHUm9SWFBUeTFESDZwVHdnR3haWTBhbWZfZF96bW55NEUya1NXdGpqRGNEQVA1dUJRRHNqUEZsc2k2eENVNkJsaVFydi1mVkw5eWJvb0liTGNIdW5IellmVzJYTnpzYU1FRGJyVXNnaUtpQ2I4WEFXdVdJY0FpWGwxd2x0bVJpZWMzekh2MTlFRWxaT05oV3llc2JzWUZrdDFhbg?oc=5",
-        "score": 0
-      },
-      {
-        "title": "Dollar retreats, pound falls after Bank of England meeting - CNBC",
-        "summary": "Dollar retreats, pound falls after Bank of England meeting &nbsp;&nbsp; CNBC",
-        "publishedAt": "Thu, 17 Dec 2026 02:37:00 GMT",
-        "source": "CNBC",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUWhLNHJQMFpiTnJkS1ZScWFZSW9yeU1YNmYtZ3dZQk1Sb01SN1UtLWdma1ZCbTBKR3oyTC11RlZqbjlUQm9Ic1BGTFR6N1ZyUmtDNm85NWQtVEc3dk1XdjJPMEdqUmx5YWVNY1lXcXY2c1hJdEpiQUNVMkx6SDk2T2J30gGHAUFVX3lxTE80OWgzX3pJd2FTOG93bXNobDh1VFlEZU4yZjl2Q1M5UkxEc2djeGJnZDQxdmMyamRWYzBMbHhXNHpoeWN5SnZqVWZVdVptbnFTdDYxMkV5NTMxdE1xak5ZTDk3WnJYb3lqX0xXaThtNUwyeVhyVkYxQWdOUG5tb013M0JkMXhZVQ?oc=5",
+        "title": "Federal Reserve Bank of Atlanta at risk of losing vote on interest rates - 95.5 WSB",
+        "summary": "Federal Reserve Bank of Atlanta at risk of losing vote on interest rates &nbsp;&nbsp; 95.5 WSB",
+        "publishedAt": "Fri, 18 Dec 2026 14:56:54 GMT",
+        "source": "95.5 WSB",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUm53c0Q4VHBtQWMtbmQ0OTUybk80U1Y3dGZXLWFIVnRpajZFa0d6WnVQWHlyQ3A0dUxtSFBKVG1BLVFVUDNJVG1uWF9na1Rtb1B4Q1h3QWY5aXBDbWJBd0tsbl9zUURuQkxEa1VqMko1UWhzTXpOVWJHbTg4bV93SWRIUHhfTWdZcXRVeks5bGFDcjgzUXNpeEpEUnpDREJlLVhRNUJPaDZxcklKLTFPZHRSVlN5NndZWmNYVjRjZVHSAdQBQVVfeXFMUFZpZUcwOVpjbmNZMFZibkdYc0RTdmZjNmZCNHd2UnE1cEFNcHNQVmR3eGlvUGlKVXRkMHNHZEx0Z1FXaklIOWhqaEk2Q3JfaVFOUEdiY2ZxTzRyQXc5OXVneUxUS0NOYkFZQ1BPN3hJRl9CUmlRdmVmQU4zNVZaVm9pVW5oNUtDX3lkVVF6Rkh5LW9fZWROUGoyaWdOYWQ3OER1Y0I2Ry10Q0hHbU9LdGZGLXIycmJLdV9jcVhoMHZ1a0VpUXVmamZtTHFOMjROcmVxaGg?oc=5",
         "score": 0
       }
     ]
