@@ -1,5 +1,5 @@
 {
-  "generatedAtJst": "2026-12-19 11:05",
+  "generatedAtJst": "2026-12-20 10:53",
   "startingCapitalJpy": 1000000,
   "policy": {
     "basePair": "USD/JPY",
@@ -14,18 +14,18 @@
     "directionLabel": "中立",
     "confidence": 0.51,
     "summary": "中立を基本シナリオにします。トレンド、IMM、ニュースが拮抗しているため、最大50%の制約内でも動かす量は抑えています。",
-    "score": 0.024,
+    "score": 0.032,
     "reasons": [
       "直近のUSD/JPYは157.690で、1つ前の観測値からの勢いを0.00として評価しました。",
       "IMMの円ポジションは-84,200で、前週比の変化を0.09として売買比率に反映しました。",
       "ニュースは中立寄りです。",
-      "レバレッジなし、最大移動比率50%のルールにより、今回の推奨比率は1%です。"
+      "レバレッジなし、最大移動比率50%のルールにより、今回の推奨比率は2%です。"
     ]
   },
   "recommendation": {
     "action": "HOLD",
-    "allocationRatio": 0.01,
-    "moveAmountJpy": 10000,
+    "allocationRatio": 0.02,
+    "moveAmountJpy": 20000,
     "cashJpyAfterTrade": 1000000,
     "usdAfterTrade": 0
   },
@@ -88,8 +88,8 @@
     {
       "timeJst": "2026-06-28 08:00",
       "action": "様子見",
-      "ratio": 0.01,
-      "amountJpy": 10000,
+      "ratio": 0.02,
+      "amountJpy": 20000,
       "usdJpy": 157.69,
       "totalJpy": 1000000
     }
@@ -114,14 +114,14 @@
   "news": {
     "provider": "Google News RSS",
     "summary": "ニュースは中立寄りです。",
-    "score": -0.036,
+    "score": 0,
     "items": [
       {
-        "title": "The Federal Reserve Act of 1913: A milestone in building the world’s best financial system - George W. Bush Presidential Center",
-        "summary": "The Federal Reserve Act of 1913: A milestone in building the world’s best financial system &nbsp;&nbsp; George W. Bush Presidential Center",
-        "publishedAt": "Fri, 18 Dec 2026 20:12:34 GMT",
-        "source": "George W. Bush Presidential Center",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNa3FhREg5amNlTmx6SkdVcmU5MTRhNTVYdlVtVklZbEdPcnlUMy1xd1A0TGc5Y21CdTlId01ra2xnUmxTc1NHZ3dCeWR1WjJkZlB4Q0hWRUNhanBPZXBVOEl0RHY3MWVwWUVFUnduUUJ3WDlIdkJGZVIyVlNRQWlWSEVIcFA1VlM4a2NhM3FZRG9IR2dVVGpuZTYzZURiLXlLaExsTEVVc3UyRmpUbU5GR1pnNWVEdUczcU80SGZ5d2JYUkdoWTg4?oc=5",
+        "title": "Tenth District Manufacturing Activity Continued to Increase in December - Kansas City Fed",
+        "summary": "Tenth District Manufacturing Activity Continued to Increase in December &nbsp;&nbsp; Kansas City Fed",
+        "publishedAt": "Thu, 17 Dec 2026 19:43:09 GMT",
+        "source": "Kansas City Fed",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONVdnSl9MVDVXMGV4QzNfa0VGM3hGQUxlSUVRSUliQU15cC1uU3dnMEtTb0NXWlY0THVKZjBpdnNQUFE0QlNadUVyMTM4UE1FY2JUSDNYWDZqQV9Xc2htQnVMVnNTUm45Z0JmcU1leGRSNl9RT3htQTZhX21PU1VjczRFLWgyb08tSjVJbWVpWnBpdC1jS1pmR1RrNHExRG1OZEZhWDU3QlFYZmVtek5SdmhraEJOOHo5cE84dDBTNHVRZw?oc=5",
         "score": 0
       },
       {
@@ -133,27 +133,27 @@
         "score": 0
       },
       {
-        "title": "Behind the Yen Intervention Threat Sits a Fed and BOJ Policy Split - www.stonex.com",
-        "summary": "Behind the Yen Intervention Threat Sits a Fed and BOJ Policy Split &nbsp;&nbsp; www.stonex.com",
-        "publishedAt": "Fri, 18 Dec 2026 10:53:00 GMT",
-        "source": "www.stonex.com",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT3QxaGVmZWdFNkUtZXp1eDN1MDU0bXJ1Z1l3dEp2THctMVA0UThOdzdLUzY1SF9MUXlBVGk3NEJtOW5waW5pWDV4RnYtOVRwS1JJTEdHTGttT19ld3Y4dVpYa2t0QV9FOVEyWkE2MUxlNTRNNzlET0trUmFvM3V4SW54OGlQQmhNZ3loTjU1SmxnT0xIQnhsU3Y1R2pvSlUzbVlubHBheHo?oc=5",
-        "score": -0.18
-      },
-      {
-        "title": "The Federal Reserve Moves To Restore Regulatory Tailoring - The American Action Forum",
-        "summary": "The Federal Reserve Moves To Restore Regulatory Tailoring &nbsp;&nbsp; The American Action Forum",
-        "publishedAt": "Fri, 18 Dec 2026 19:11:53 GMT",
-        "source": "The American Action Forum",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUFpWZldxTThyU0ZNdTRiWkVsb2ZxaV9DTlZQZWdnLURzR2ZWN0ZhZ2o5VU0wVDF6RzdjcklkZUtsSFNhSTFkWktxTzlNN3BGSzRfZVlxMDFhNXlxZEMzNGlTNWJad1Y1SlFud2tpVkpEamVMWVRlbFhrTTJuVnpRUGFoMXdlWF9QRldydGFHYnNxNTZSU294Q2hVYktUSDA4TE9xQw?oc=5",
+        "title": "Yen wavers after BOJ delivers expected hike, dollar on best run since 2023 - CNBC",
+        "summary": "Yen wavers after BOJ delivers expected hike, dollar on best run since 2023 &nbsp;&nbsp; CNBC",
+        "publishedAt": "Fri, 18 Dec 2026 02:11:00 GMT",
+        "source": "CNBC",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNmJqNGtYcXBkMlBKakpnaFpMSTc3NVdFWGVzOGwwbGhxdzZUSDBGNmRqUC14TndXWGVxdFBJVy1pOXBwemcya2dLNG84cnhxV2hmcjc2RVhEQmR6TVVLcFhHdmVoT3pYZWVZVTdad0ZLcHFONTN3amJYbEpySi1iYmNpZm1DNWlm0gGOAUFVX3lxTE1QeXgzNXl3eHV3LUJOVzZCa0VFNlQ3a1pNeVJaWTJWZU8zOHRxTFMwdHpZc2R2RmlPTEs5dzRUWDFsV2JuOTk4NUNXakd3aENOMHA3SnpVaFVBN1o2a21QeFBNSFFlOUhmVW9Cakl4TGtmdGlYSFdLLWlGeDl0alFFQkN5dTduZ1ViV0JudkE?oc=5",
         "score": 0
       },
       {
-        "title": "Federal Reserve Bank of Atlanta at risk of losing vote on interest rates - 95.5 WSB",
-        "summary": "Federal Reserve Bank of Atlanta at risk of losing vote on interest rates &nbsp;&nbsp; 95.5 WSB",
-        "publishedAt": "Fri, 18 Dec 2026 14:56:54 GMT",
-        "source": "95.5 WSB",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUm53c0Q4VHBtQWMtbmQ0OTUybk80U1Y3dGZXLWFIVnRpajZFa0d6WnVQWHlyQ3A0dUxtSFBKVG1BLVFVUDNJVG1uWF9na1Rtb1B4Q1h3QWY5aXBDbWJBd0tsbl9zUURuQkxEa1VqMko1UWhzTXpOVWJHbTg4bV93SWRIUHhfTWdZcXRVeks5bGFDcjgzUXNpeEpEUnpDREJlLVhRNUJPaDZxcklKLTFPZHRSVlN5NndZWmNYVjRjZVHSAdQBQVVfeXFMUFZpZUcwOVpjbmNZMFZibkdYc0RTdmZjNmZCNHd2UnE1cEFNcHNQVmR3eGlvUGlKVXRkMHNHZEx0Z1FXaklIOWhqaEk2Q3JfaVFOUEdiY2ZxTzRyQXc5OXVneUxUS0NOYkFZQ1BPN3hJRl9CUmlRdmVmQU4zNVZaVm9pVW5oNUtDX3lkVVF6Rkh5LW9fZWROUGoyaWdOYWQ3OER1Y0I2Ry10Q0hHbU9LdGZGLXIycmJLdV9jcVhoMHZ1a0VpUXVmamZtTHFOMjROcmVxaGg?oc=5",
+        "title": "Speech by Vice Chair for Supervision Bowman on modernizing banking supervision: a shared agenda for the Americas - Federal Reserve (.gov)",
+        "summary": "Speech by Vice Chair for Supervision Bowman on modernizing banking supervision: a shared agenda for the Americas &nbsp;&nbsp; Federal Reserve (.gov)",
+        "publishedAt": "Wed, 25 Nov 2026 08:00:00 GMT",
+        "source": "Federal Reserve (.gov)",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03Mkd3YWZlb04wQkQ1M1hFUDU1a1VvUHAxOHhSTlo3Z05rbEtfUFBITHRwZkN0MnJUT1dkOHJtZmN1bThIc2pueWZtUFA3eENOdV9SdEtaSGNyaHhlczRjd0ViY1M5MWVSdkg3V1ZJOERiWVN6dEhB?oc=5",
+        "score": 0
+      },
+      {
+        "title": "De Novo Banks Adapt to Changing Conditions - Federal Reserve Bank of Atlanta",
+        "summary": "De Novo Banks Adapt to Changing Conditions &nbsp;&nbsp; Federal Reserve Bank of Atlanta",
+        "publishedAt": "Tue, 15 Dec 2026 17:05:05 GMT",
+        "source": "Federal Reserve Bank of Atlanta",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOVRRcUlrczBlUk5HZFBoQ3Z5ODJYM0toa0lfbk1CYXRENS16U2VyQ25EYzBQWW10cG1wZ3NNLWQxWmE0S3lmQzNQT0p4MW4xU2FDYmtZSGtCSlRTRVRqYXA2eVdWTDlrY29HTGVrWWxkQ0RBR0ZTSVhwa1lvNjIzSnVPX1l0WndmUWNWSEQ4MXJEdkVHLU1hX0dvQzRLUHc5b1FfcQ?oc=5",
         "score": 0
       }
     ]
