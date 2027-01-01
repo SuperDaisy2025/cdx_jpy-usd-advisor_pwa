@@ -1,5 +1,5 @@
 {
-  "generatedAtJst": "2026-12-31 12:41",
+  "generatedAtJst": "2027-01-01 12:46",
   "startingCapitalJpy": 1000000,
   "policy": {
     "basePair": "USD/JPY",
@@ -14,7 +14,7 @@
     "directionLabel": "中立",
     "confidence": 0.51,
     "summary": "中立を基本シナリオにします。トレンド、IMM、ニュースが拮抗しているため、最大50%の制約内でも動かす量は抑えています。",
-    "score": 0.032,
+    "score": 0.039,
     "reasons": [
       "直近のUSD/JPYは157.690で、1つ前の観測値からの勢いを0.00として評価しました。",
       "IMMの円ポジションは-84,200で、前週比の変化を0.09として売買比率に反映しました。",
@@ -114,46 +114,46 @@
   "news": {
     "provider": "Google News RSS",
     "summary": "ニュースは中立寄りです。",
-    "score": 0,
+    "score": 0.036,
     "items": [
       {
-        "title": "Dollar holds gains after Fed meeting minutes - Reuters",
-        "summary": "Dollar holds gains after Fed meeting minutes &nbsp;&nbsp; Reuters",
-        "publishedAt": "Wed, 30 Dec 2026 20:02:24 GMT",
+        "title": "Why Japan’s yen could stage a comeback in 2027 – despite a hawkish Fed - South China Morning Post",
+        "summary": "Why Japan’s yen could stage a comeback in 2027 – despite a hawkish Fed &nbsp;&nbsp; South China Morning Post",
+        "publishedAt": "Thu, 31 Dec 2026 23:00:15 GMT",
+        "source": "South China Morning Post",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNjJHR3F0VFBLZ2ljNkhlV3B3Q0xyTVl1bVBjWnRsbFI2clZYdHpBSWRHTW9CSFhGa1dmQ3hyeDI4a1lnZmVqUzBPakNub3kwLTBqLXg5bHpoVXdIYVpMaTJYU3gxRHlmLUl1VzJ5clF2ZU1mN0pLaTNrVF9maUpqYVFsb1dqTHJiTFdLcHNqaDk4eS0zSlA0ME5OSnFCQms0Z0lIdThJREF6cU5fZFdfMVZudWFQRndkaHRsNVJqZ9IBvwFBVV95cUxOX3ZHU08xdktMZE5GNmd4YnlwcnY5ck41U2lldTg1VTFteThVaFY0VFYwSUM0YTZ6a0lxX0VBeFdKMGV0VXlSME4tY2FheVIwYkJhVEpqS0xGTkRKWFJFUFZXUUpJWHhGaGQweFVsd19XRzZZMXBrN3d4UXlJazdSRXlQVTFIR2pfT19JWTFMb3RiYTF1ZjJhNVA0TnJ3NXZlMFRFTDMzUGZ6cFhHWkdXUG9RUm4zbktSX3l0MVVTcw?oc=5",
+        "score": 0.18
+      },
+      {
+        "title": "Could Ripple’s Banking License Give XRP Access to the Federal Reserve? - Yahoo Finance",
+        "summary": "Could Ripple’s Banking License Give XRP Access to the Federal Reserve? &nbsp;&nbsp; Yahoo Finance",
+        "publishedAt": "Thu, 31 Dec 2026 16:42:39 GMT",
+        "source": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxON25YaGtnVWs5eWIzai1zV2RRX1BXeXBkWm9iVm12YXo0Ykx2Yy1OSVBDV0VMOUhLLUZVRFVmZWszTDZWenJnT2hjYnA0REtZNXViVmp5TTAtcFFxZW9jcENwOTAyOWhOYnZCZ1R1QTZJbmZlX3kxRGI3ckY2el9SM2w5SnNWaDA4YmhlMTNiaXp4VjR0ZEhSNFNoUkdEdw?oc=5",
+        "score": 0
+      },
+      {
+        "title": "Fed injects $20.5 billion in repo facility ahead of year-end - Reuters",
+        "summary": "Fed injects $20.5 billion in repo facility ahead of year-end &nbsp;&nbsp; Reuters",
+        "publishedAt": "Thu, 31 Dec 2026 20:06:49 GMT",
         "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVjBjLVhrX25acHhxdU0wRlNNNzIzNXh0elhtemFzZjVLQUIwaUw2NDVBZGo2YmVpQ1NINW13OWE0SnVfc1BKNzJWUWJkSmlSc1o2cnc2UVp5bk82Yk1nOTlMRlNIY3R3Y1NMNG1MQ0QyT01lN2RVTnNCZEFMYlVFdGpzVXAya1BFbWdtTTI4dTY5REVRRExJcnRQTWR2WnpZYTRN?oc=5",
         "score": 0
       },
       {
-        "title": "Fed and FDIC Announce 2027 Community Reinvestment Act Thresholds - Consumer Finance Monitor",
-        "summary": "Fed and FDIC Announce 2027 Community Reinvestment Act Thresholds &nbsp;&nbsp; Consumer Finance Monitor",
-        "publishedAt": "Wed, 30 Dec 2026 17:36:15 GMT",
-        "source": "Consumer Finance Monitor",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZXByQjktei10ZlpDUzRxMGxWYWtHZ1hpb3hFTWdoS29CMGVJYzF2QmFEUXppb0ZGNjZybGtPV3Q0cm9HTkM1ZUpQYnJreUVJd3FUUmpkRTFwTENqRGtZeWltdjFNUFMyX24xVmd3RDltWWRQYUQxTmU3ZWFnUTE1bjZVakk4QWowTG9Gdk5JVk5ELS0wRjFzSGFJYVpvelpqSVRPc1VOMkNIaDJfVTlONXdVRVBfUQ?oc=5",
+        "title": "Could Ripple’s Banking License Give XRP Access to the Federal Reserve? - 24/7 Wall St.",
+        "summary": "Could Ripple’s Banking License Give XRP Access to the Federal Reserve? &nbsp;&nbsp; 24/7 Wall St.",
+        "publishedAt": "Thu, 31 Dec 2026 16:42:00 GMT",
+        "source": "24/7 Wall St.",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNakhKOUtZVkduUVg3MUEyLTI0NnhLbWRPb0hQV19qYWU5NWE2SDgwRjNMYWthMnNLOEZZYmhEcGJReE1TLUUtZDlpVUxqTkVBUzFsTTYxN21ScUsyZzQ4eFFyUnQ4blJXWmg5eXB5WGo3dFhVNGVjMTJWQ0xIWXlmTGk4MXlIOER4RTFHOElNeWFld2EydlVpMW1tZjg5emxpTm40RzdGZXZQeU9TSTZkYWg3aDYxdlgwNnJfSkEwVHJmZWwzcEE?oc=5",
         "score": 0
       },
       {
-        "title": "Banking Analytics: An Overview of U.S. Banks’ Q3 Performance - Federal Reserve Bank of St. Louis",
-        "summary": "Banking Analytics: An Overview of U.S. Banks’ Q3 Performance &nbsp;&nbsp; Federal Reserve Bank of St. Louis",
-        "publishedAt": "Mon, 28 Dec 2026 17:34:49 GMT",
-        "source": "Federal Reserve Bank of St. Louis",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQek94OW5vOTF5anY0Z1RCTUhuOWkxMkZnbU5IQk9XWTJjQ2lOQkN1REJvZklGdUlwajBlTDRVLXB4UTZCc2pGeEdHNjFMNTdfWlBsV0lLTnQ5c256UEpZMHJUV0VNcUVZUHZnMkFDSFhfVGIxamVRYk5NNDZVdFdUNXFhS0tUcXRlZnJkekhfXzBjRDdYT0tMUm5PMHBKRHVVOE5n?oc=5",
-        "score": 0
-      },
-      {
-        "title": "Texas manufacturing activity accelerates despite weakening perceptions of general business activity - Federal Reserve Bank of Dallas",
-        "summary": "Texas manufacturing activity accelerates despite weakening perceptions of general business activity &nbsp;&nbsp; Federal Reserve Bank of Dallas",
-        "publishedAt": "Mon, 28 Dec 2026 21:24:32 GMT",
-        "source": "Federal Reserve Bank of Dallas",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOTDlCMmhjNjRSWUZpWXdOdVo5MzY0dFowdkhaaHB3MURqRERKcUN2RThIcXFHcTdyVlNXcXJQR0pDUzJ5enpRLTVvbzZOWG96MWp3R2dFSlM5UUNiZ1A2MXpEME1mOTVz?oc=5",
-        "score": 0
-      },
-      {
-        "title": "Dollar reaches 22-month high as Fed minutes loom - CNBC",
-        "summary": "Dollar reaches 22-month high as Fed minutes loom &nbsp;&nbsp; CNBC",
-        "publishedAt": "Tue, 29 Dec 2026 04:06:00 GMT",
+        "title": "Dollar holds gains after Fed meeting minutes - CNBC",
+        "summary": "Dollar holds gains after Fed meeting minutes &nbsp;&nbsp; CNBC",
+        "publishedAt": "Wed, 30 Dec 2026 02:42:00 GMT",
         "source": "CNBC",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTERpay1NM3JmelY3MnlmanNlenF2MktXSWtQanNmMHMwSHhSTmJ0ckRHYXgxcVNtWWJzNXBfcEF6LVR0S3N5YnQwSGFCcTFXUXdFel9wTV9JZ2JJcl9ULUhNc2xFYlREVXd5S3BJSVI0MjhpYVdpQVFRdGVHamd2MU5R0gGHAUFVX3lxTFBzMGlRN0haNFlHRFNhcE1qM2J5ZHdvOUNXUkhYc3BOTng3RnlRLXpvdDJnMUNCa1IxMHhKTE5wYVl1d1NzM0M5Y2ZyWkhyWEZlS0JVNDdmcFBZdl8xRkYyT3F1NzgwWGQ2dGRob2FXMUd5RzYxWGVKeXNKYnNKVDA0ejZtMU1NQQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVXA5WUFSUFMydFhnTHlGRkM1NW9ZTnpMRXo3c1o3eEZoaXIyZDMtRERqaWZhNlloOFdhSU1nTUhpTHg0ajVCZk1zRGViRGFTZGJpbVJMcnY3VjdRVDQzSHIzNzVDVGxILVFPeHUyTEdMVmZaOHdvYmxDWDdNelNDTTdmV3RMTFHSAYwBQVVfeXFMTm5NeFpLOXJKSERNdFZ2TWVhbkNZd0hIdmVaV0NVTkpCS2ZLdXN3eGtINlhDU0hKQ0dSM0lrbC05VEFMOXJyR2JUVGkzSTBpcktGMTI3UkhqU3NFbEtkaFAtdFNXbk1Xa0hON21UY3AyQ0NhcUVDNkMzN3NMeHhIZXdBRHpDQzRZc1pUclc?oc=5",
         "score": 0
       }
     ]
